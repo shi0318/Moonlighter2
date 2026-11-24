@@ -1311,7 +1311,7 @@
           "Early Access start: November 19, 2025",
           "Version 1.0 launch: September 2, 2026",
           "Date first announced: August 5, 2026, in a first-party Steam post",
-          "Physical editions: 13 November 2026, with Silver Lining Interactive"
+          "Boxed editions have separate dates by region. See the <a href=\"/version-1-0-update/#physical-editions-dates-formats-and-buying-checks\">current physical edition schedule</a>."
         ]
       },
       {
@@ -1526,23 +1526,21 @@
   },
   "version-1-0-update": {
     "slug": "version-1-0-update",
-    "title": "Moonlighter 2 Version 1.0: Features and Progression Changes",
-    "description": "Moonlighter 2 version 1.0: the Infinite Endless Vault threshold rule, Hardcore Mode, the four Endless Weapon Aspects, the Bomb Path, Shop Level 5, and physical editions.",
-    "kicker": "Version 1.0 · launch build contents",
+    "title": "Moonlighter 2 Version 1.0 Guide and Physical Editions",
+    "description": "See what Moonlighter 2 version 1.0 adds, how to plan your first Infinite Vault run, and which boxed editions are listed for November 27 or December 10.",
+    "kicker": "Version 1.0 guide",
     "status": "Launch-day update",
-    "intro": "Moonlighter 2: The Endless Vault left Early Access on September 2, 2026. The launch-day announcement from Digital Sun and 11 bit studios is the only first-party description of what actually shipped, and it is unusually specific in some places while giving no numbers at all in others. This page keeps those apart: the rules 1.0 publishes — the Infinite Endless Vault reset condition, what each Endless Weapon Aspect special does, what Hardcore Mode costs you — and the values it never provides.",
+    "intro": "Moonlighter 2: The Endless Vault reached version 1.0 on September 2, 2026 on PC, PS5, Xbox Series X|S and Nintendo Switch 2. Silver Lining Direct now lists its boxed Standard and Collector’s Editions for November 27, while Sega lists December 10 in Japan. If you are returning to an existing save, finish Will’s story to unlock Infinite Endless Vault, then plan around one gold threshold per run.",
     "sections": [
       {
         "heading": "What actually changed on September 2",
         "paragraphs": [
-          "The announcement opens with the line that matters for the store page: Moonlighter 2: The Endless Vault is “officially out of Early Access on PC, and console versions are available now”. The Steam listing has followed. The release field reads Sep 2, 2026, the Early Access tag is gone, and the genres are now Action, Adventure and RPG.",
-          "Note what that sentence does not do: it asserts that console versions exist without naming a single console. Steam still lists Windows as the only platform, so if you came looking for confirmation of a specific console release, the launch post is not it."
+          "Version 1.0 ended PC Early Access, completed the main story and added the Infinite Endless Vault postgame. Steam’s September 10 Hotfix 1 adds a DirectX 11 or 12 choice and addresses quest and dungeon issues. If you play on console, use your console’s software update before your first run. Check the installed version on that platform when following a fix that mentions a specific build. <a href=\"/moonlighter-2-hotfix-1/\">See the Steam Hotfix 1 guide.</a>"
         ],
         "bullets": [
           "Early Access ran from November 19, 2025 to September 2, 2026 — roughly nine and a half months.",
           "The main story now has an ending. Version 1.0 adds quests, cutscenes and discoveries that bring Will’s journey in Tresna to its conclusion, and changes the world around you along the way.",
-          "A postgame exists past that ending, and it is the headline addition rather than a bonus mode.",
-          "Platform listed on Steam: Windows. Console versions are asserted by the developer but not named."
+          "The boxed copies follow the digital launch on separate regional schedules."
         ]
       },
       {
@@ -1629,10 +1627,23 @@
         ]
       },
       {
-        "heading": "Physical editions arrive November 13, 2026",
+        "heading": "Physical editions, dates, formats and buying checks",
         "paragraphs": [
-          "Digital Sun and 11 bit studios are partnering with Silver Lining Interactive on physical editions releasing on 13 November 2026, more than two months after the digital launch. Two versions are announced: a standard boxed copy, and a Collector’s Edition.",
-          "The Collector’s Edition contents are itemised: art cards, patches, a poster, stickers, a metal coin, and a digital artbook. No price, no platform list and no retailer is given for either edition."
+          "Silver Lining Direct lists November 27, 2026 for all six boxed listings checked on November 24. There are Standard and Collector’s Editions for PC, PlayStation 5 and Nintendo Switch 2. The September launch post originally gave November 13. Use the date on the exact product listing and check local stock or shipping before counting on a delivery date. <a href=\"https://direct.silverliningint.com/collections/moonlighter-2-the-endless-vault-physical-editions-collectors-complete\">Silver Lining’s edition listings</a>",
+          "In Japan, Sega lists December 10, 2026 for the PS5 and Nintendo Switch 2 boxed releases. Xbox Series X|S is part of the digital launch. Silver Lining’s collection lists the three boxed platforms above. <a href=\"https://sega.co.jp/release/260902_1.html\">Sega’s Japan announcement</a>"
+        ],
+        "bullets": [
+          "PC: check which storefront redeems the code and whether activation has any region restrictions. A boxed product listing alone does not identify the activation storefront.",
+          "PS5: check the box region and whether your console can read discs before choosing a boxed copy. If you already have progress elsewhere, check <a href=\"/save-transfer-progress-guide/\">the supported save-transfer path</a> before buying on a different platform.",
+          "Nintendo Switch 2: match the exact Switch 2 packaging and region, then check the seller’s media and download details before ordering. The platform’s digital release is already available.",
+          "Collector’s Edition: check the game platform first, then decide if you want the metal coin, cards, patches, poster and stickers. The artbook is digital. The main game is in both editions."
+        ]
+      },
+      {
+        "heading": "Choose your first goal after updating",
+        "paragraphs": [
+          "If you are still in the story, finish it before looking for the Infinite Endless Vault. Check the quest you were following and test your usual weapon in a familiar room. This gives you a quick way to spot an input or performance issue before committing to a long expedition.",
+          "If the postgame is open, read the current threshold target, choose one weapon you handle well, and check your gold between branches. Treat a missing gold target as a reason to adjust the next attempt, since partial threshold progress resets. If you want to try the Bomb Path or an Endless Aspect, use a short ordinary room first so you can learn its trigger before relying on it for a threshold. <a href=\"/infinite-vault-threshold-budget-route/\">Plan a threshold run</a>."
         ]
       },
       {
@@ -1645,8 +1656,7 @@
           "No damage, Sharpness or critical values for any Endless Weapon Aspect.",
           "No hit-count trigger or blast radius for the Bomb Path.",
           "No Shop Level 5 unlock cost, and no final Bloblet total.",
-          "No save-transfer or wipe rule for Early Access files — the launch post does not mention saves at all.",
-          "No console platform names, despite the post confirming console versions are out."
+          "The September 2 announcement does not describe what happens to Early Access saves."
         ]
       },
       {
@@ -1786,7 +1796,32 @@
         "description": "A source-tracked Moonlighter 2 shop guide covering player-set prices, customers, decorations, perks, and village investment."
       }
     ],
-    "sources": []
+    "sources": [
+      {
+        "label": "Version 1.0 launch notes",
+        "url": "https://store.steampowered.com/news/app/2350790/view/1842846814440235",
+        "publisher": "Digital Sun / 11 bit studios",
+        "status": "official",
+        "lastChecked": "2026-11-24",
+        "note": "September 2 launch and the rules for the postgame, weapon aspects, Bomb Path, Shop Level 5 and Hardcore Mode. The boxed date in this post was the original schedule."
+      },
+      {
+        "label": "Silver Lining boxed editions",
+        "url": "https://direct.silverliningint.com/collections/moonlighter-2-the-endless-vault-physical-editions-collectors-complete",
+        "publisher": "Silver Lining Interactive",
+        "status": "official",
+        "lastChecked": "2026-11-24",
+        "note": "Six PC, PS5 and Switch 2 product listings give November 27 for the Standard and Collector’s Editions."
+      },
+      {
+        "label": "Japanese boxed edition announcement",
+        "url": "https://sega.co.jp/release/260902_1.html",
+        "publisher": "Sega",
+        "status": "official",
+        "lastChecked": "2026-11-24",
+        "note": "December 10, 2026 for the PS5 and Nintendo Switch 2 boxed editions in Japan."
+      }
+    ]
   },
   "moonlighter-2-hotfix-1": {
     "slug": "moonlighter-2-hotfix-1",

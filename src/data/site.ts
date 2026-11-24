@@ -70,7 +70,7 @@ export const LATEST_GUIDES = [
     href: '/version-1-0-update/',
     title: 'Moonlighter 2 Version 1.0 Update: Everything in the Launch Build',
     description:
-      'The Infinite Endless Vault reset rule, Hardcore Mode, the four Endless Weapon Aspects, the Bomb Path, Shop Level 5, and the November 13 physical editions.',
+      'The Infinite Endless Vault reset rule, 1.0 changes and current boxed edition dates by platform and region.',
     priority: 'New',
   },
   {
@@ -163,7 +163,7 @@ const LEGACY_REQUIRED_GUIDES = [
   { href: '/moonlighter-2-dungeon-extraction-guide/', title: 'Dungeon Extraction Guide', description: 'When to turn a Moonlighter 2 run around, how to preserve a valuable haul, and what the official loop confirms.', priority: 'P1', image: 'hero' },
   { href: '/moonlighter-2-boss-completion-guide/', title: 'Boss Completion Guide', description: 'How to track the named boss completion goals without inventing a full boss route or damage table.', priority: 'P1', image: 'shot2' },
   { href: '/moonlighter-2-postgame-guide/', title: 'Version 1.0 Postgame Guide', description: 'A post-launch checklist for the main story conclusion, Infinite Endless Vault, Shop Level 5 and new systems.', priority: 'New', image: 'shot5' },
-  { href: '/version-1-0-update/', title: 'Version 1.0 Update: Everything in the Launch Build', description: 'The Infinite Endless Vault reset rule, Hardcore Mode, the four Endless Weapon Aspects, the Bomb Path, Shop Level 5, and the November 13 physical editions.', priority: 'New', image: 'shot4' },
+  { href: '/version-1-0-update/', title: 'Version 1.0 Guide and Physical Editions', description: 'The Infinite Endless Vault reset rule, 1.0 changes and current boxed edition dates by platform and region.', priority: 'New', image: 'shot4' },
   { href: '/bosses/', title: 'Moonlighter 2 Bosses', description: 'Every boss Steam names, ordered by how many owners have actually beaten them, plus the Ultimate Challenge and Endless Vault completion rates.', priority: 'New', image: 'hero' },
   { href: '/save-transfer-progress-guide/', title: 'Moonlighter 2: The Endless Vault Save Transfer and Progress Guide', description: 'What happened at the 1.0 transition, what Steam Cloud actually covers, and why no official wipe or migration rule was ever published.', priority: 'New', image: 'shot5' },
   { href: '/moonlighter-2-switch-2/', title: 'Moonlighter 2 Switch 2: Is It Coming to Nintendo Switch 2?', description: 'Current official platform evidence, the Switch 2 answer, and what to watch for in a first-party announcement.', priority: 'New', image: 'header' },

@@ -8,7 +8,7 @@ const PAGE_LASTMOD = {
 "/infinite-vault-threshold-budget-route/": "2026-11-01",
   '/': '2026-09-07',
   '/beginner-guide/': '2026-09-07',
-  '/version-1-0-update/': '2026-09-03',
+  '/version-1-0-update/': '2026-11-24',
   '/release-date/': '2026-09-03',
   '/version-1-release-date/': '2026-09-03',
   '/gameplay-preview/': '2026-09-03',
