@@ -1,4 +1,93 @@
 {
+  "greed-colosseum-risk-reward-guide": {
+    "slug": "greed-colosseum-risk-reward-guide",
+    "title": "Moonlighter 2 Greed Colosseum Guide: When to Take the Risk",
+    "description": "Find the Greed Colosseum after a boss, understand what a loss does to your backpack relics, and decide when the extra rewards justify the risk.",
+    "kicker": "Dungeons · Greed Colosseum",
+    "status": "Launch-day update",
+    "intro": "Take the Greed Colosseum route when the chance at legendary relics or boss materials is worth risking the quality of what Will is already carrying. If your bag holds the best stock you have found for the next shop opening, return to Tresna first. A boss win gives you the opportunity to choose. Clearing the optional challenge is a separate fight.",
+    "sections": [
+      {
+        "heading": "Where the Greed Colosseum appears",
+        "paragraphs": [
+          "Digital Sun and 11 bit studios introduced the Greed Colosseum in the Greed &amp; Glory update. Their announcement sets the unlock at the fifth Endless Vault key and describes the Colosseum as an alternate path after defeating a boss. Sliver discovered the area, which is built around waves of combat that get harder as you go. Check for the alternate path after a boss once your progress shows the fifth key unlocked. A key milestone and a boss win are two separate things to check if the route is missing.",
+          "The fifth key is a story-progression milestone. The Infinite Endless Vault added in 1.0 opens after the main story and scores a gold threshold within one run. Boss Rush is another format, built around fights and perk rooms. Look for the Colosseum by name after the boss if your goal is the optional side challenge. <a href=\"/version-1-0-update/\">See what the full 1.0 release adds.</a>"
+        ]
+      },
+      {
+        "heading": "What you can win and what a loss costs",
+        "paragraphs": [
+          "The launch announcement for the mode describes legendary relics and additional boss materials as possible rewards. It also describes a laurel crown on Will when he beats his previous record. If you are there for a material, check your actual crafting requirement before staking a good haul on a possible drop. A new record can be a satisfying objective even when you have no current need for more materials.",
+          "The published failure rule halves the quality of relics in your backpack, including relics you brought in from earlier rooms and ones you earn in the Colosseum. Check quality on the item cards before the branch. An upgrade material and premium shop stock may serve different purposes, so read the affected item type before assuming everything in the bag behaves identically. The announcement gives a quality rule. The eventual sale price still depends on the item and shop decisions. Use your own item cards and register results for an exact gold comparison. <a href=\"/moonlighter-2-relic-loot-guide/\">See the relic and loot guide.</a>"
+        ]
+      },
+      {
+        "heading": "Make the decision while the boss room is calm",
+        "paragraphs": [
+          "First check the bag. Identify the one relic whose quality would matter most if you returned with a lower-quality version. Then check what the extra fight could advance: a crafting need, a new relic category, or practice in the Colosseum. Finally, compare the healing, health and combat options you have left with what it took to finish the boss. An encounter that used nearly all your available healing is a reason to claim the current result and try the branch after a stronger clear."
+        ],
+        "bullets": [
+          "<strong>Take the branch for a first look</strong> when the bag is replaceable, you have a familiar weapon, and learning the opening wave is worth a trip even if you leave without a premium relic.",
+          "<strong>Return to sell</strong> when the bag is already the stock you need for the next shop opening. Protect the item quality you earned and give the Colosseum its own objective on another outing.",
+          "<strong>Try for materials</strong> when a desired boss material has a confirmed use and the boss left you with a comfortable margin. Keep track of the material source separately from the gold you hope to make.",
+          "<strong>Save a short session for a familiar route</strong> if you need to stop soon. The Colosseum adds waves after a boss, so budget for the extra fights before taking the fork. The developers’ November 24 Steam post discusses short handheld sessions. It announces an award nomination request and gives no new balance rules."
+        ]
+      },
+      {
+        "heading": "Use your first attempt to learn one repeatable decision",
+        "paragraphs": [
+          "Bring a weapon whose recovery and attack distance you already know. Early in the attempt, notice which action still lets you move when the next enemy begins an attack. If an early wave drains more healing than expected, keep the equipment stable between attempts. Change your choice of range, positioning or when you finish an attack first, then compare the result. A full build swap makes it difficult to tell what helped.",
+          "When the game gives you an option to leave or advance, read what it promises about the current loot before acting. Note which wave you reached, what reward appeared and what was still in the bag at the end. Record the platform, version and difficulty if you want to compare with another player. The official notes establish the penalty on failure and the reward categories. They leave exact reward rolls and the outcome of every exit prompt to the current game interface.",
+          "Decide before the attempt what would make you stop at the next exit. A player practicing the opening can stop once they understand how the first wave spreads out. A player who entered for a particular material can check the reward as soon as it appears and compare any further risk against that success. When health feels low and neither aim is complete, write down what drained the most healing. That gives the next attempt a concrete adjustment and keeps a rough clear from turning into a second expensive decision."
+        ]
+      },
+      {
+        "heading": "Turn the result into a better second run",
+        "paragraphs": [
+          "Back in Tresna, compare the same relic cards before and after the attempt if you took a record of the starting bag. Write down whether any existing relic changed quality and what new item you earned. Separate the quality change from the price a customer actually accepts. If the main goal was a material, count success by the recipe it advances. If the goal was practice, note one wave or enemy pattern you can prepare for next time.",
+          "Earlier patch notes mention specific Colosseum progression faults, including an Aeolia boss exit that could block continuation. If a route never presents its completion or exit after a clear, keep your installed version and a short description of where control stopped. That is a different report from losing the fight and seeing the expected bag penalty. <a href=\"/moonlighter-2-stuck-enemies-softlock-guide/\">Troubleshoot a dungeon softlock.</a>"
+        ]
+      }
+    ],
+    "relatedPages": [
+      {
+        "href": "/moonlighter-2-dungeon-extraction-guide/",
+        "title": "Dungeon extraction guide",
+        "description": "Choose when to return with loot on an ordinary expedition."
+      },
+      {
+        "href": "/infinite-vault-threshold-budget-route/",
+        "title": "Infinite Endless Vault threshold guide",
+        "description": "Plan the separate postgame challenge around a one-run gold target."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Greed & Glory update",
+        "url": "https://store.steampowered.com/news/posts/?enddate=1773237641&feed=steam_community_announcements",
+        "publisher": "Digital Sun / 11 bit studios",
+        "status": "official",
+        "lastChecked": "2026-11-26",
+        "note": "March 11 update gives the fifth-key milestone, post-boss branch, reward types and backpack penalty."
+      },
+      {
+        "label": "Greed & Glory announcement trailer",
+        "url": "https://www.youtube.com/watch?v=-Sh-gUEt2T4",
+        "publisher": "11 bit studios",
+        "status": "official-media",
+        "lastChecked": "2026-11-26",
+        "note": "Publisher describes the Colosseum as wave-based."
+      },
+      {
+        "label": "Official Steam news feed",
+        "url": "https://steamcommunity.com/app/2350790/allnews/",
+        "publisher": "Digital Sun / 11 bit studios",
+        "status": "official",
+        "lastChecked": "2026-11-26",
+        "note": "June 3 Early Access fixes, September 2 version 1.0 launch and its separate postgame challenge, September 10 Steam Hotfix 1, and November 24 handheld nomination post."
+      }
+    ]
+  },
   "gauntlets-hold-attack-crowd-spacing": {
     "slug": "gauntlets-hold-attack-crowd-spacing",
     "title": "Moonlighter 2: Gauntlet Controls and Safer Crowd Spacing",
@@ -723,6 +812,12 @@
     "intro": "The safest Moonlighter 2 dungeon route is not always the deepest one. Extraction is the bridge between a successful fight and a shop inventory, so the decision should weigh the haul already in your backpack, remaining healing, the next route choice, and what failure would cost you. This version 1.0 field guide turns that decision into a repeatable check. It does not claim a magic room count or one health threshold that fits every build; instead, it helps you identify when another room has a purpose and when returning is the stronger play.",
     "showImageCredit": false,
     "sections": [
+      {
+        "heading": "If the route forks after a boss",
+        "paragraphs": [
+          "A post-boss fork can lead to an optional challenge with its own loot rules. Check <a href=\"/greed-colosseum-risk-reward-guide/\">what you risk by entering Greed Colosseum</a> before bringing a valuable backpack into the next fight."
+        ]
+      },
       {
         "heading": "Set a run objective before entering",
         "paragraphs": [
