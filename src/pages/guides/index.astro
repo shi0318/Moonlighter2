@@ -3,14 +3,13 @@ import GuideCard from '../../components/GuideCard.astro';
 import Pagination from '../../components/Pagination.astro';
 import Layout from '../../layouts/Layout.astro';
 import { ASSETS } from '../../data/assets';
-import { REQUIRED_GUIDES, SITE } from '../../data/site';
+import { GUIDE_PAGE_SIZE, REQUIRED_GUIDES, SITE } from '../../data/site';
 
 // The manual queue is maintained newest-first until individual page dates are added.
 const orderedGuides = [...REQUIRED_GUIDES];
-const PAGE_SIZE = 9;
 const currentPage = 1;
-const totalPages = Math.ceil(orderedGuides.length / PAGE_SIZE);
-const visibleGuides = orderedGuides.slice(0, PAGE_SIZE);
+const totalPages = Math.ceil(orderedGuides.length / GUIDE_PAGE_SIZE);
+const visibleGuides = orderedGuides.slice(0, GUIDE_PAGE_SIZE);
 const title = 'Moonlighter 2 Guide Hub — Latest Guides';
 const description = 'Browse Moonlighter 2 guides for items, prices, shops, dungeons, weapons, beginners, and release updates, newest maintained entries first.';
 ---

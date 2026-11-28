@@ -3171,4 +3171,5 @@ const INLINE_PAGES: Record<string, PageData> = {
 
 export const PAGE_DATA: Record<string, PageData> = { ...curatedContent as Record<string, PageData>, ...TRUST_PAGES };
 
+export const GUIDE_PAGE_SIZE = 10;
 export const REQUIRED_GUIDES = Object.values(PAGE_DATA).filter(p => !["about","contact","privacy-policy","terms","editorial-policy"].includes(p.slug)).map(p => ({href: "/"+p.slug+"/",title:p.title,description:p.description,priority:"Guide",image:"hero"}));

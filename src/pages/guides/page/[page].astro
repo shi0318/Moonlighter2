@@ -3,18 +3,15 @@ import GuideCard from '../../../components/GuideCard.astro';
 import Pagination from '../../../components/Pagination.astro';
 import Layout from '../../../layouts/Layout.astro';
 import { ASSETS } from '../../../data/assets';
-import { REQUIRED_GUIDES, SITE } from '../../../data/site';
+import { GUIDE_PAGE_SIZE, REQUIRED_GUIDES, SITE } from '../../../data/site';
 
 const orderedGuides = [...REQUIRED_GUIDES];
-const PAGE_SIZE = 9;
 export function getStaticPaths() {
-  const PAGE_SIZE = 9;
-  const orderedGuides = [...REQUIRED_GUIDES];
-  const totalPages = Math.ceil(orderedGuides.length / PAGE_SIZE);
+  const totalPages = Math.ceil(REQUIRED_GUIDES.length / GUIDE_PAGE_SIZE);
   return Array.from({ length: Math.max(0, totalPages - 1) }, (_, i) => { const page = i + 2; return { params: { page: String(page) }, props: { page, totalPages } }; });
 }
 const { page, totalPages } = Astro.props;
-const visibleGuides = orderedGuides.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+const visibleGuides = orderedGuides.slice((page - 1) * GUIDE_PAGE_SIZE, page * GUIDE_PAGE_SIZE);
 const title = `Moonlighter 2 Guide Hub — Page ${page}`;
 const description = 'More Moonlighter 2 guides, kept in the maintained newest-first editorial order.';
 ---

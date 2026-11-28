@@ -1,4 +1,91 @@
 {
+  "moonlighter-2-save-and-go-patch-guide": {
+    "slug": "moonlighter-2-save-and-go-patch-guide",
+    "title": "Moonlighter 2 Save & Go Guide: Dungeon Autosaves and Patch Fixes",
+    "description": "Learn when the November 27 Save & Go patch saves a dungeon run, what to check after resuming, and how to retest its shop and achievement fixes.",
+    "kicker": "Patch guide · November 27, 2026",
+    "status": "Launch-day update",
+    "intro": "Moonlighter 2 now autosaves at key moments inside a dungeon. With the November 27 Save & Go patch, you can take a break and resume from your last save. Finish a room, confirm the reward or close the chest before leaving, then check where the game resumes. The update is live on all platforms according to Digital Sun and also changes shop sessions and fixes several dungeon issues.",
+    "sections": [
+      {
+        "heading": "When the patch saves a dungeon run",
+        "paragraphs": [
+          "Digital Sun and 11 bit studios identify four examples of dungeon save points. These are actions to finish before you stop playing. If your main concern is keeping a reward, the reward itself is easier to check after resuming when you finish the interaction first."
+        ],
+        "bullets": [
+          "<strong>Enter a new room.</strong> Let the transition complete before deciding to stop. Note the room you entered so you can recognize it when you resume.",
+          "<strong>Defeat all enemies in a room.</strong> Wait until the fight is over. If you want the reward too, complete that interaction rather than assuming the clear includes a later selection.",
+          "<strong>Choose a room reward.</strong> Finish the selection and check that the reward or perk is reflected in the interface before leaving.",
+          "<strong>Close a chest.</strong> Complete any selection you want from the chest and close it normally. If you want to verify the result, note one item you expect to see again."
+        ]
+      },
+      {
+        "heading": "Try resuming once before trusting it with your best haul",
+        "paragraphs": [
+          "Update the game on the platform you are using, then choose a familiar dungeon on a save you can afford to test. The publisher announced that Save &amp; Go went live on all platforms. The code shown in a Steam download or build history can differ from the version displayed by a console. Note what your install actually shows when comparing results.",
+          "Pick one save point to test. On a low-risk trip, clear a room and choose its reward. Close any open menus and use the game's normal exit flow when you reach the point where you want to stop. On your next launch open the same slot and inspect the room, route and chosen reward. Write down the last action you completed if the resumed state is earlier than you expected. Repeat with the same action before testing a different trigger.",
+          "The announcement describes resuming from the last save. It gives no promise about restoring an exact mid-fight position or the most recent action before a crash. It also does not establish a separate undo or manual-save command. If a sync prompt presents conflicting copies, verify the device and slot before choosing a replacement. <a href=\"/save-transfer-progress-guide/\">Save transfers and cloud recovery</a> cover that separate decision.",
+          "If a return loads the correct room but a reward seems missing, separate where the game resumed from what it kept. Check the displayed perk or backpack and compare it with what you saw just before quitting. Record whether you actually finished the selection or only saw the reward prompt. That gives you a precise test for the next attempt and a useful sequence to report if the same result repeats."
+        ]
+      },
+      {
+        "heading": "Autosave and extraction answer different questions",
+        "paragraphs": [
+          "Saving lets you stop playing and come back to an expedition. Extraction brings the run's loot back to Tresna for the next shop opening or upgrade. If you want to get away from the device, complete a save action. If your run objective is already met and you want the materials in town, use the normal extraction route. A saved run is still a live run when you resume it, so it still has the decisions and risks of the chosen mode. <a href=\"/moonlighter-2-dungeon-extraction-guide/\">Dungeon extraction guide</a>",
+          "For example, if you clear a room and take a useful upgrade material, you can finish the interaction and pause your session. If you need the material on the workbench now, return to Tresna. Similarly, if you are planning the optional branch after a boss, assess the relic risk on its own. The Save &amp; Go notes mention a stairs fix for enemies in some Colosseum rooms. They do not announce any change to the branch's loot penalty. <a href=\"/greed-colosseum-risk-reward-guide/\">Greed Colosseum guide</a>"
+        ]
+      },
+      {
+        "heading": "Retest the shop fixes at levels 4 and 5",
+        "paragraphs": [
+          "The update lengthens the selling cycle for level 4 and 5 shops to give the larger floor more time. For a comparison, use familiar items and your usual prices for one opening before rearranging everything. Check which displays were still stocked when the session ended and whether you had time to handle the busiest part of the floor. The change can affect your allocation of stock and attention across the whole session. The notes do not publish a new duration or guarantee a particular sale count.",
+          "The patch also fixes DLC decorations that would unequip after you re-entered the shop. If that happened to you, equip one affected decoration, leave by your normal route and return to the same shop on the updated build. Check the placement before changing the layout. <a href=\"/shop-guide/\">Shop stock and upgrades</a>",
+          "If your previous problem was stock left on the far side at closing time, start with a layout you already know and note when you reach that part of the store. Then check whether you had enough time to respond before the end. Move one display or change one set of items for the next comparison. This keeps the longer selling cycle separate from the effects of repricing or moving an entire floor's worth of goods."
+        ]
+      },
+      {
+        "heading": "Humble Hero and the other dungeon fixes",
+        "paragraphs": [
+          "The notes fix a case where Humble Hero could fail to unlock after the Curator was defeated with a broom. Check your achievement list before a retry, then complete the requirement on an updated build and check the result. The notes do not say that a kill from before the patch will be credited automatically. Record the weapon and platform if a new clear still does not register. <a href=\"/dungeons-the-gallery/#the-curator-boss-guide\">The Curator encounter</a>"
+        ],
+        "bullets": [
+          "Check Bonus Treasure if its rewards previously appeared on top of one another.",
+          "Check a perk pedestal after a long run if it previously offered empty slots after many selections.",
+          "Check the corridor near Andrei in the Gallery or Aeolia if it previously blocked movement. The same patch lists fixes for pink graphics on returning to the main menu, along with general stability, performance, audio and localization work."
+        ]
+      }
+    ],
+    "relatedPages": [
+      {
+        "href": "/save-transfer-progress-guide/",
+        "title": "Save transfer, cloud sync and recovery",
+        "description": "Identify which save slot and platform copy to preserve."
+      },
+      {
+        "href": "/moonlighter-2-stuck-enemies-softlock-guide/",
+        "title": "Stuck enemies and dungeon softlocks",
+        "description": "Record whether the failure blocks movement, rewards or a transition."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Save & Go Patch notes",
+        "url": "https://store.steampowered.com/news/app/2350790/view/667257305800115137?l=english",
+        "publisher": "Digital Sun / 11 bit studios",
+        "status": "official",
+        "lastChecked": "2026-11-28",
+        "note": "November 27 lists dungeon autosaves, shop cycle and decoration changes, and specific dungeon and achievement fixes."
+      },
+      {
+        "label": "Digital Sun platform rollout statement",
+        "url": "https://bsky.app/profile/digitalsungames.com/post/3n3cixqml4y2e",
+        "publisher": "Digital Sun",
+        "status": "official",
+        "lastChecked": "2026-11-28",
+        "note": "Developer confirms the update is available on all platforms and says players can resume from the last save."
+      }
+    ]
+  },
   "greed-colosseum-risk-reward-guide": {
     "slug": "greed-colosseum-risk-reward-guide",
     "title": "Moonlighter 2 Greed Colosseum Guide: When to Take the Risk",
@@ -2107,6 +2194,7 @@
       {
         "heading": "Autosave: You Cannot Sleep Mid-Run",
         "paragraphs": [
+          "The November 27 Save &amp; Go patch adds autosaves during expeditions. They can occur when you enter a room, clear its enemies, choose its reward or close a chest. Sleep is a town action. Use the <a href=\"/moonlighter-2-save-and-go-patch-guide/\">Save &amp; Go guide</a> to check when you can pause a run and what to verify on return.",
           "Steam Cloud and in-game saving solve different problems. Cloud synchronization transfers available save data; it does not determine when an expedition is written to the local save. Before a long trip, inspect the game’s current save feedback and use its normal save or exit sequence. Do not interrupt the process merely because the Steam library lists Cloud support."
         ]
       },
@@ -2114,7 +2202,7 @@
         "heading": "What the loop actually saves",
         "paragraphs": [
           "After an expedition, finish the hub actions you intended to preserve and look for the normal save indication before closing. On the next launch, confirm the intended slot and progression. If the result is unexpected, preserve the copies you have and investigate the synchronization state before starting another session that could overwrite them.",
-          "Steam Cloud is on the listing. It syncs a file that exists. It does not add a mid-floor rest. See <a href=\"/save-transfer-progress-guide/\">save transfer</a> for the 1.0 migration silence, and <a href=\"/shop-guide/\">the shop</a> for the counter you still run yourself."
+          "Steam Cloud can sync a save that already exists. Check the game's last saved run independently from the device-to-device synchronization status."
         ],
         "bullets": [
           "<a href=\"/moonlighter-2-dungeon-extraction-guide/\">Extraction</a>",
@@ -2245,7 +2333,7 @@
       {
         "heading": "A return to town, in order",
         "paragraphs": [
-          "Extract with the pendant if the bag is the prize. Sleep is the hub save. You cannot sleep mid-run. Put relics on the displays, read the customer, and take the sale before you open a weapon menu.",
+          "Extract with the pendant when you want the loot in Tresna. Save &amp; Go can preserve a run while you take a break. Once back in town, put relics on the displays, read the customer, and take the sale before opening a weapon menu.",
           "Eris at the Witch Hut is the first vendor players upgrade: potions, health, and dungeon perk unlocks. Ms. Scratch raises the shop level. K33P3R adds merchant bonuses. The Countess sells showcases that raise a whole rarity. Those are safe spends. A new sword is not, until the meter on the current one is boring."
         ],
         "bullets": [

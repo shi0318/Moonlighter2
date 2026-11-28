@@ -1,5 +1,6 @@
 // Add a path only after that page has had a material, verifiable update.
 const PAGE_LASTMOD = {
+  '/moonlighter-2-save-and-go-patch-guide/': '2026-11-28',
   '/greed-colosseum-risk-reward-guide/': '2026-11-26',
 "/gauntlets-hold-attack-crowd-spacing/": "2026-11-12",
 "/keeper-storage-quick-stash-materials/": "2026-11-10",
@@ -13,12 +14,12 @@ const PAGE_LASTMOD = {
   '/release-date/': '2026-09-03',
   '/version-1-release-date/': '2026-09-03',
   '/gameplay-preview/': '2026-09-03',
-  '/save-transfer-progress-guide/': '2026-09-03',
+  '/save-transfer-progress-guide/': '2026-11-28',
   '/steam-features-guide/': '2026-09-03',
   '/co-op-status/': '2026-09-03',
   '/moonlighter-2-switch-2/': '2026-09-03',
   '/weapons/': '2026-09-03',
-  '/shop-guide/': '2026-09-03',
+  '/shop-guide/': '2026-11-28',
   '/dungeon-guide/': '2026-09-03',
   '/walkthrough/': '2026-09-03',
   '/bosses/': '2026-09-02',
