@@ -1,4 +1,94 @@
 {
+  "moonlighter-2-humble-hero-broom-guide": {
+    "slug": "moonlighter-2-humble-hero-broom-guide",
+    "title": "Moonlighter 2 Humble Hero: Broom Boss Guide After Save & Go",
+    "description": "Unlock Humble Hero in Moonlighter 2 with a broom boss clear. Check the November 27 Curator fix, prepare the Broom Spear, and diagnose a missing unlock.",
+    "kicker": "Achievements · November 30, 2026",
+    "status": "Verified",
+    "intro": "Humble Hero asks you to defeat a boss with the broom. Equip the Broom Spear, pick a boss you can clear reliably, and check the actual achievement or trophy list after the fight. The November 27 Save & Go patch fixes a case where Humble Hero failed to unlock after a broom win against the Curator. The Curator is the boss named in that fix. Steam’s achievement wording allows a boss generally.",
+    "sections": [
+      {
+        "heading": "Update the game and check your achievement list",
+        "paragraphs": [
+          "Moonlighter 2: The Endless Vault left Early Access with its September 2, 2026 full 1.0 release on PC, PlayStation 5, Xbox Series X|S and Nintendo Switch 2. Save &amp; Go is a post-launch patch. Digital Sun confirmed on November 27 that it was available on all platforms. Check the installed version or update history on the platform you are about to use. The platform rollout does not establish the presence or wording of an achievement menu on every release. <a href=\"https://www.youtube.com/watch?v=ry3sXfJNVAg\">11 bit studios’ launch trailer</a> · <a href=\"https://bsky.app/profile/digitalsungames.com/post/3n3cixqml4y2e\">Digital Sun’s patch rollout</a>",
+          "Before entering a dungeon, open the achievement list available on your platform and check your active account. On Steam, Humble Hero is described as defeating a boss with the broom. If it is already marked earned, a missing popup during another attempt tells you little. If the entry is locked and your last broom win against the Curator was on an older build, make a fresh attempt. The patch notes do not promise automatic credit for an old clear. <a href=\"https://store.steampowered.com/news/app/2350790/view/667257305800115137?l=english\">Official Save &amp; Go notes</a>"
+        ]
+      },
+      {
+        "heading": "Set up a clear you can recognize",
+        "paragraphs": [
+          "Find the Broom Spear in your equipment and verify the displayed name in the slot you will actually use. It's the starting weapon, so look there before considering extra purchases or upgrades. Choose a boss you have already learned if your current progress gives you access to one. The practical goal is to manage its patterns with a familiar loadout while giving the broom an uncomplicated clear. <a href=\"/spear-guide/#broom-spear-spear-guide\">Broom Spear weapon reference</a> · <a href=\"/bosses/\">Boss directory</a>",
+          "Keep the difficulty, gear and route you normally use if they make the attempt manageable. If your previous failed attempt used a gun, another weapon or a source of ongoing damage, you can simplify this one by relying on ordinary broom attacks in the boss room. Keep your normal healing and defensive options available. Use the boss’s familiar recovery windows to land a few attacks before backing away, and keep enough health for a longer clear if your usual weapon is stronger.",
+          "Use the broom throughout the fight and finish with an identifiable broom hit for a clean retest. Steam's wording gives the weapon and the objective. It does not specify the exact final-hit logic, whether every hit has to come from the broom, or how splash or passive damage is counted. Keeping the damage source simple gives you one result you can describe accurately if the achievement stays locked.",
+          "If an encounter offers a choice between taking a longer opening and getting to safety, take the opening you are used to surviving. Keep familiar gear around the broom and check its name before entering the boss room. If an optional perk describes extra damage after a hit, keep its name in your notes or pick a familiar alternative for the clean attempt. During a retry, check the equipped weapon again before beginning the fight. That takes less time than discovering the wrong weapon after a successful clear."
+        ]
+      },
+      {
+        "heading": "Choose the Curator only when it serves your attempt",
+        "paragraphs": [
+          "If you want to reproduce the scenario the update fixes and can still reach the encounter, take the broom to the Curator in the Gallery. Check the encounter guide for the floor’s signals and safe attack windows. Start with a few controlled openings and wait for the boss's next move before committing to a longer sequence. Using the familiar pattern matters more than trying to match damage from your usual weapon. <a href=\"/dungeons-the-gallery/#the-curator-boss-guide\">The Curator encounter</a>",
+          "If the Curator is inconvenient to reach, choose a reachable regular boss you already understand. The public requirement uses the general term boss, and the patch singles out the Curator as the failed-unlock case. If you are explicitly comparing an earlier Curator failure with the patch, document the comparison as incomplete if you use a different boss. A normal dungeon fight also avoids relying on unconfirmed eligibility for formats such as Boss Rush."
+        ]
+      },
+      {
+        "heading": "Check the list after the room resolves",
+        "paragraphs": [
+          "Let the defeat animation and any normal reward interaction finish. Check the achievement itself in the platform interface, especially if your notification settings hide the popup. Record the boss, the weapon you had equipped, the last source of damage you observed and whether the list changed. A completed boss fight and an achievement marked earned are separate results. If you were hunting a copy of the Curator fix, keep both observations.",
+          "If you have good loot after the fight, finish the expedition according to your normal plan. Save &amp; Go adds dungeon autosave points, including room and reward actions, and lets you resume from the last save. That is useful for pausing a run. It gives no documented way to rewind a cleared boss or compel the platform to award a trophy. <a href=\"/moonlighter-2-save-and-go-patch-guide/\">Save &amp; Go autosave guide</a> · <a href=\"/moonlighter-2-dungeon-extraction-guide/\">Dungeon extraction guide</a>"
+        ]
+      },
+      {
+        "heading": "If Humble Hero stays locked",
+        "paragraphs": [
+          "Check whether the game was updated before the failed attempt and whether you were looking at the same account you played on. If the client indicates pending sync, let it reconnect and check the list once more. If your damage came from several sources, shorten the next test by using only ordinary broom blows wherever practical. Use a normal boss your save can reach and keep one clear on record before you repeat it.",
+          "If an updated game with a completed broom-only boss kill still shows the achievement locked, keep the save. Give support the platform and build shown on your device, the boss and route, the displayed equipment name, what you used for the last hit, the reward screen you saw and the state of the achievement afterward. If you already tried both the Curator and another boss, write down their results separately. <a href=\"https://www.reddit.com/r/Moonlighter/comments/1w5j9a6/official_technical_support_guide_moonlighter_2/\">Moonlighter 2 technical support guide</a>"
+        ]
+      }
+    ],
+    "relatedPages": [
+      {
+        "href": "/spear-guide/#broom-spear-spear-guide",
+        "title": "Broom Spear weapon reference",
+        "description": "Confirm which starting weapon to equip for the attempt."
+      },
+      {
+        "href": "/dungeons-the-gallery/#the-curator-boss-guide",
+        "title": "The Curator encounter",
+        "description": "Prepare for the specific Gallery boss named in the November fix."
+      },
+      {
+        "href": "/moonlighter-2-save-and-go-patch-guide/",
+        "title": "Save & Go patch guide",
+        "description": "Check the autosave triggers and the other fixes in the November update."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Save & Go Patch notes",
+        "url": "https://store.steampowered.com/news/app/2350790/view/667257305800115137?l=english",
+        "publisher": "Digital Sun / 11 bit studios",
+        "status": "official",
+        "lastChecked": "2026-11-30",
+        "note": "November 27 identifies the Curator-specific Humble Hero failure and lists the dungeon autosave triggers."
+      },
+      {
+        "label": "Humble Hero’s description on Steam",
+        "url": "https://steamcommunity.com/profiles/76561198836941111/achievements/2350790",
+        "publisher": "Valve / Steam",
+        "status": "official",
+        "lastChecked": "2026-11-30",
+        "note": "Valve’s public achievement view shows the developer-supplied requirement to defeat a boss with the broom."
+      },
+      {
+        "label": "Digital Sun’s version 1.0 platform announcement",
+        "url": "https://www.youtube.com/watch?v=ubieVpMj9WE",
+        "publisher": "Digital Sun",
+        "status": "official",
+        "lastChecked": "2026-11-30",
+        "note": "The developer announces the September 2 end of Early Access and version 1.0 for PC, Switch 2, PS5 and Xbox."
+      }
+    ]
+  },
   "moonlighter-2-save-and-go-patch-guide": {
     "slug": "moonlighter-2-save-and-go-patch-guide",
     "title": "Moonlighter 2 Save & Go Guide: Dungeon Autosaves and Patch Fixes",
@@ -46,7 +136,7 @@
       {
         "heading": "Humble Hero and the other dungeon fixes",
         "paragraphs": [
-          "The notes fix a case where Humble Hero could fail to unlock after the Curator was defeated with a broom. Check your achievement list before a retry, then complete the requirement on an updated build and check the result. The notes do not say that a kill from before the patch will be credited automatically. Record the weapon and platform if a new clear still does not register. <a href=\"/dungeons-the-gallery/#the-curator-boss-guide\">The Curator encounter</a>"
+          "The notes fix a case where Humble Hero could fail to unlock after the Curator was defeated with a broom. Check your achievement list before a retry, then complete the requirement on an updated build and check the result. The notes do not say that a kill from before the patch will be credited automatically. Use the <a href=\"/moonlighter-2-humble-hero-broom-guide/\">Humble Hero broom boss guide</a> to prepare and record a repeatable attempt. <a href=\"/dungeons-the-gallery/#the-curator-boss-guide\">The Curator encounter</a>"
         ],
         "bullets": [
           "Check Bonus Treasure if its rewards previously appeared on top of one another.",

@@ -1,5 +1,6 @@
 // Add a path only after that page has had a material, verifiable update.
 const PAGE_LASTMOD = {
+  '/moonlighter-2-humble-hero-broom-guide/': '2026-11-30',
   '/moonlighter-2-save-and-go-patch-guide/': '2026-11-28',
   '/greed-colosseum-risk-reward-guide/': '2026-11-26',
 "/gauntlets-hold-attack-crowd-spacing/": "2026-11-12",
