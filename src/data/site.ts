@@ -47,7 +47,7 @@ export const SITE = {
   steamUrl: SOURCES.steam.url,
   steamNewsUrl: SOURCES.steamNews.url,
   contactEmail: 'nmlkareem161@gmail.com',
-  lastVerified: '2026-12-13',
+  lastVerified: '2026-12-14',
   heroImage: 'moonlighter-2-shot-1.jpg',
   themeColor: '#d99a50',
   genres: ['Action', 'Adventure', 'RPG'],

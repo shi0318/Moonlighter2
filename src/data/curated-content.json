@@ -1,4 +1,161 @@
 {
+  "steam-deck-verified-checks": {
+    "slug": "steam-deck-verified-checks",
+    "title": "Moonlighter 2 Steam Deck Verified Checks: Suspended Runs, Save & Go and the December 10 Build",
+    "description": "What Steam Deck Verified, Save & Go autosaves and the December 10, 2026 public build do and do not confirm for a Moonlighter 2 handheld session, with ordered pre-session and failure checks.",
+    "kicker": "Handheld session checks · December 14, 2026",
+    "status": "Verified",
+    "intro": "A Steam Deck Verified label tells you how a game is presented on the Steam store; it does not promise that every suspend, resume or dungeon run survives a handheld session. Moonlighter 2 has two separate things to keep apart: the November 27 Save & Go patch, which added autosaves at key moments inside a dungeon, and a Deck session you interrupt by suspending the system or closing the game. A <a href=\"https://steampeaks.com/app/2350790/moonlighter-2-the-endless-vault/patches\">third-party build record</a> also shows a public Windows build on December 10, 2026, but that record does not publish what changed and does not describe a Deck-specific fix. This page owns the handheld-session question: what to check before a run, how to read a resume, and what Verified does not settle. For desktop DirectX comparisons use the <a href=\"/moonlighter-2-directx-stutter-test/\">stutter test guide</a>; for the patch's dungeon and achievement fixes use the <a href=\"/moonlighter-2-save-and-go-patch-guide/\">Save & Go patch guide</a>.",
+    "sections": [
+      {
+        "heading": "What Verified answers, and what it does not",
+        "paragraphs": [
+          "Steam Deck Verified is a store compatibility label. It is a statement about how the game is categorized for Deck users, not a per-session durability guarantee, not a frame-rate target, and not a published rule about how the game handles system suspend. The store listing separately names full controller support, Steam Cloud and Family Sharing; those are listing features, not a description of what happens to an interrupted dungeon run.",
+          "A useful reading is to separate three layers: the store label (how the game is presented), the game's own autosave behaviour (when Moonlighter 2 writes a save), and the device's suspend/resume behaviour (how the session is held in memory). A problem on any one layer can look like a problem on the others. A run that returns to an earlier room after a resume is a save-timing question; a crash while the system wakes is a stability question. Verified does not choose between them."
+        ],
+        "note": {
+          "label": "Boundary",
+          "text": "No official patch note in this record states that Steam Deck Verified was granted on a specific date, or that the December 10, 2026 build changed suspend/resume behaviour. Those remain unanswered questions, not facts to fill in."
+        }
+      },
+      {
+        "heading": "Save & Go, suspending and closing are three different interruptions",
+        "paragraphs": [
+          "The November 27, 2026 Save & Go patch added autosaves at key moments inside a dungeon, and Digital Sun's rollout statement says players can resume from the last save. That is a game-side rule tied to reaching a save moment. Suspending a Deck holds the current session at the system layer; closing the game hands control back to the last save the game wrote. Those are different mechanisms, and only the first is described by the patch notes.",
+          "For a handheld session, this means the useful observation is not \"did it boot\" but \"where did it resume\". Note the room, the backpack state, the reward or chest you had already confirmed, and the point at which you interrupted the run. The patch guide recommends finishing a room and confirming its reward or closing the chest before leaving; the same habit gives you a concrete checkpoint on a Deck. If a resume returns you to an earlier state, record whether you had reached a save moment at all, rather than concluding that the save was corrupted.",
+          "The <a href=\"/save-transfer-progress-guide/\">save transfer guide</a> covers what Steam Cloud does and does not cover across the version 1.0 transition. Cloud sync and in-dungeon autosave are separate questions: a cloud sync can complete while the position inside a run is still determined by the last save moment the game wrote."
+        ],
+        "table": {
+          "heading": "Handheld interruption checks at a glance",
+          "headers": [
+            "What happened",
+            "First check",
+            "What the check does not confirm"
+          ],
+          "rows": [
+            [
+              "You suspended the Deck mid-run and woke it later",
+              "Compare the resumed room, backpack and reward state with what you recorded before suspending",
+              "That Verified promises anything about system sleep, or that the December 10 build changed suspend handling"
+            ],
+            [
+              "You closed the game and relaunched",
+              "Check where the last confirmed save moment was, using the room and reward notes",
+              "That a cloud sync restores an in-dungeon position rather than the last saved state"
+            ],
+            [
+              "A new public build appeared in the Steam build record",
+              "Open the installed build's update history or properties and compare the version boundary",
+              "That anything changed on Steam Deck, or that a fix note was published"
+            ],
+            [
+              "The game crashed or loaded slowly during a run",
+              "Note the build, the room, graphics settings and whether a save moment was reached",
+              "That the store label caused or rules out the failure"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Ordered checks before a handheld session",
+        "paragraphs": [
+          "These are editorial checks based on the published store features, the November patch notes and the official tech-support guidance — not a developer-prescribed handheld procedure. Run them in order so that one observation is not mistaken for another.",
+          "The <a href=\"/release-date/\">release and platform checklist</a> is the right place for edition, platform and boxed-date questions; the checks below start once you already have the Steam build running on a Deck."
+        ],
+        "bullets": [
+          "Check the installed build's update history or properties before the session, and record the identifier you see. A third-party record of a December 10, 2026 public Windows build at 12:05 UTC is an observation, not a patch note for your device.",
+          "Check that controller prompts match the input you are using. Official tech-support guidance says to disable Steam Input if a PS4 or PS5 controller shows Xbox button prompts.",
+          "Check graphics settings before a long run if stability has been a problem: the <a href=\"/moonlighter-2-directx-stutter-test/\">site record of that guidance</a> recommends all graphics options on Low, Antialiasing on FSR3, and the upscaling preset on Balanced or Quality on Steam Deck.",
+          "Check that Steam Cloud is enabled if you rely on it across devices, then confirm the save slot you are actually loading; this is a sync condition, not an in-run checkpoint.",
+          "Start with one short run and note the first save moment you can confirm by a reward, chest or room transition.",
+          "Interrupt deliberately once — suspend or close — and record where the game resumes. Keep that note next to the installed build identifier so later builds do not inherit a stale conclusion."
+        ]
+      },
+      {
+        "heading": "Read the December 10 build without over-reading it",
+        "paragraphs": [
+          "The third-party Steam build record shows a public Windows build on December 10, 2026 at 12:05 UTC and two builds within 30 days, one with patch notes and one unannounced; it also lists a 5.27 GB install size and review aggregates (81.3% positive all-time, 69% for recent reviews). Those are platform observations and aggregations, not official patch notes. The unannounced build in particular has no published change list to attach to a Deck symptom.",
+          "Build records also describe the Windows Steam SKU. They do not by themselves describe console SKUs, and they do not establish that the same content is installed on a Deck at a given moment. Before following any guide that assumes a specific fix, compare the guide's version boundary with the update history or properties of your installed build. The <a href=\"/moonlighter-2-hotfix-1-retest-guide/\">Hotfix 1 retest guide</a> shows the same discipline applied to an older, named patch.",
+          "Player reports in the recent-review window mention long loading times and crashes during dungeon runs on PC and Steam Deck. A report identifies a problem worth checking; it does not prove a cause, a fix or a version boundary. Keep the report, the build identifier and the settings together so a later session can be compared to a specific state."
+        ],
+        "note": {
+          "label": "Evidence class",
+          "text": "Store features and the November patch notes are official or platform facts. Build timings, install size and review aggregates come from a third-party tracker; Deck crash reports are player observations. Checklists and retest orders on this page are editorial guidance."
+        }
+      },
+      {
+        "heading": "When a handheld run fails: first checks in order",
+        "paragraphs": [
+          "A failed resume can come from a save that was never written, a session that did not survive suspend, a settings-related crash, or a build you have not identified. Resolve them in this order rather than changing several things at once.",
+          "If a crash keeps ending runs, follow the official tech-support steps that apply: on PC, exit and fully close Steam then relaunch, reinstall the GPU driver cleanly, disable overlays and overclocking tools, and verify the integrity of the game files. The Deck-specific graphics and Steam Input advice above comes from that same thread. After one change, repeat the same short run and compare it with your earlier note."
+        ],
+        "bullets": [
+          "Record the exact symptom: crash on wake, crash in a room, long load, or a resume at an earlier state.",
+          "Check whether you had reached a confirmed save moment before the interruption; if not, treat the resume position as a save-timing question.",
+          "Check the installed build identifier and whether an update was applied between the two sessions.",
+          "Check graphics and Steam Input settings against the official tech-support guidance, changing one item at a time.",
+          "Check cloud sync and the save slot only after the local session is stable, so a sync issue is not confused with an in-run issue.",
+          "Repeat one controlled run and keep the result beside the build identifier; do not generalize a single resume into a universal rule."
+        ]
+      },
+      {
+        "heading": "What still holds from the older guides",
+        "paragraphs": [
+          "The desktop DirectX 11 / DirectX 12 comparison added by Hotfix 1 remains a PC option discussed in the <a href=\"/moonlighter-2-directx-stutter-test/\">stutter test guide</a>; it is not a Deck setting described here. The November 27 Save & Go patch's dungeon, shop and achievement fixes still belong to the <a href=\"/moonlighter-2-save-and-go-patch-guide/\">patch guide</a>, and the version 1.0 transition and cloud questions still belong to the <a href=\"/save-transfer-progress-guide/\">save transfer guide</a>. A new public build does not by itself reset a save, restore an old one, or invalidate those version boundaries.",
+          "This page adds one thing those pages do not: a handheld-session frame that separates the store's Verified label, the game's save moments, the device's suspend behaviour and the current build identifier. It publishes no frame-rate target, no battery estimate, no suspend time limit and no claim that Verified guarantees a specific resume outcome — none of those numbers or promises appear in the dated sources used here."
+        ]
+      }
+    ],
+    "table": null,
+    "relatedPages": [
+      {
+        "href": "/moonlighter-2-save-and-go-patch-guide/",
+        "title": "Save & Go patch guide",
+        "description": "Autosave moments, shop and achievement fixes from the November 27, 2026 patch."
+      },
+      {
+        "href": "/save-transfer-progress-guide/",
+        "title": "Save transfer and progress guide",
+        "description": "The version 1.0 transition, Steam Cloud coverage and the version boundary before a major update."
+      },
+      {
+        "href": "/moonlighter-2-directx-stutter-test/",
+        "title": "DirectX stutter test",
+        "description": "The desktop DX11/DX12 comparison added by Hotfix 1, and its troubleshooting order."
+      },
+      {
+        "href": "/release-date/",
+        "title": "Release, platforms and editions",
+        "description": "Confirmed platforms, boxed editions and the ordered installed-build checks."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Moonlighter 2 Steam store page",
+        "url": "https://store.steampowered.com/app/2350790/Moonlighter_2_The_Endless_Vault/",
+        "publisher": "Valve / Steam",
+        "status": "platform",
+        "lastChecked": "2026-12-14",
+        "note": "Steam Deck Verified label; Windows SKU listing with full controller support, Steam Cloud and Family Sharing. Store features are not a suspend/resume rule."
+      },
+      {
+        "label": "Save & Go Patch notes",
+        "url": "https://store.steampowered.com/news/app/2350790/view/667257305800115137?l=english",
+        "publisher": "Digital Sun / 11 bit studios",
+        "status": "official",
+        "lastChecked": "2026-12-14",
+        "note": "November 27, 2026: autosaves at key moments inside a dungeon and resume from the last save; shop cycle and specific dungeon and achievement fixes."
+      },
+      {
+        "label": "Steam public build record",
+        "url": "https://steampeaks.com/app/2350790/moonlighter-2-the-endless-vault/patches",
+        "publisher": "SteamPeaks (third-party build tracker)",
+        "status": "platform",
+        "lastChecked": "2026-12-14",
+        "note": "Public Windows build December 10, 2026 12:05 UTC; two builds in 30 days, one with patch notes and one unannounced; 5.27 GB install; review aggregates. A platform observation, not an official patch note."
+      }
+    ]
+  },
   "moonlighter-2-humble-hero-broom-guide": {
     "slug": "moonlighter-2-humble-hero-broom-guide",
     "title": "Moonlighter 2 Humble Hero: Broom Boss Guide After Save & Go",
@@ -1751,7 +1908,7 @@
       {
         "heading": "December 10 Steam build and version checks",
         "paragraphs": [
-          "A <a href=\"https://steampeaks.com/app/2350790/moonlighter-2-the-endless-vault/patches\">third-party Steam build record</a> shows a public Windows build on December 10, 2026 (12:05 UTC) and two builds within 30 days, one with patch notes and one unannounced. That is a platform observation, not an official patch note: it does not say what changed, and it does not apply to the console SKUs. Before following any guide that assumes a specific fix, open the update history or properties for your installed build and compare it with the guide's version boundary. The November 27, 2026 \"Save & Go\" rollout and the Steam Deck Verified status are earlier version boundaries covered by the <a href=\"/moonlighter-2-save-and-go-patch-guide/\">Save & Go patch guide</a> and the <a href=\"/save-transfer-progress-guide/\">save transfer guide</a>; a new public build does not by itself reset a save or restore an old one."
+          "A <a href=\"https://steampeaks.com/app/2350790/moonlighter-2-the-endless-vault/patches\">third-party Steam build record</a> shows a public Windows build on December 10, 2026 (12:05 UTC) and two builds within 30 days, one with patch notes and one unannounced. That is a platform observation, not an official patch note: it does not say what changed, and it does not apply to the console SKUs. Before following any guide that assumes a specific fix, open the update history or properties for your installed build and compare it with the guide's version boundary. The November 27, 2026 \"Save & Go\" rollout and the Steam Deck Verified status are earlier version boundaries covered by the <a href=\"/moonlighter-2-save-and-go-patch-guide/\">Save & Go patch guide</a> and the <a href=\"/save-transfer-progress-guide/\">save transfer guide</a>; for what Verified and a suspended handheld session do and do not confirm, see the <a href=\"/steam-deck-verified-checks/\">Steam Deck Verified checks</a>. A new public build does not by itself reset a save or restore an old one."
         ]
       },
       {
