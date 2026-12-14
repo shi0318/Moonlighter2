@@ -47,11 +47,11 @@ export const SITE = {
   steamUrl: SOURCES.steam.url,
   steamNewsUrl: SOURCES.steamNews.url,
   contactEmail: 'nmlkareem161@gmail.com',
-  lastVerified: '2026-09-03',
+  lastVerified: '2026-12-13',
   heroImage: 'moonlighter-2-shot-1.jpg',
   themeColor: '#d99a50',
   genres: ['Action', 'Adventure', 'RPG'],
-  platforms: ['Windows'],
+  platforms: ['Windows', 'PlayStation 5', 'Xbox Series X|S', 'Nintendo Switch 2'],
 } as const;
 
 export const NAV = [
@@ -81,9 +81,9 @@ export const LATEST_GUIDES = [
     priority: 'New',
   },
   {
-    href: '/moonlighter-2-switch-2/',
-    title: 'Moonlighter 2 Switch 2: Is It Coming to Nintendo Switch 2?',
-    description: 'What the official Steam listing confirms about platforms, the Switch 2 question, and the September 2, 2026 1.0 launch.',
+    href: '/release-date/#switch-2-is-it-coming-to-nintendo-switch-2',
+    title: 'Moonlighter 2 Release, Platforms and Edition Checklist',
+    description: 'The confirmed PC, PS5, Xbox Series X|S and Switch 2 platforms, the November 27 and December 10 boxed editions, and the ordered build checks.',
     priority: 'Platform status',
   },
   {
@@ -120,6 +120,7 @@ export const LATEST_GUIDES = [
 
 export const OFFICIAL_FACTS = [
   { label: 'Steam state', value: 'Version 1.0 released September 2, 2026. The Steam release field reads Sep 2, 2026, the Early Access tag is gone, and the listed genres are Action, Adventure and RPG. Early Access ran from November 19, 2025.', source: SOURCES.steam },
+  { label: 'Platforms and boxed editions', value: 'Version 1.0 launched on PC, PS5, Xbox Series X|S and Nintendo Switch 2. Silver Lining Direct lists Standard and Collector’s Editions for PC, PS5 and Switch 2 dated November 27, 2026, and SEGA lists a Japanese PS5 and Switch 2 physical release for December 10, 2026. Xbox Series X|S is part of the digital launch.', source: SOURCES.segaJapanBoxed },
   { label: 'Version 1.0 scope', value: 'The launch announcement confirms the main story now concludes, plus the Infinite Endless Vault postgame, four Endless Weapon Aspects, Shop Level 5, the Bomb Path perk path, Hardcore Mode, new vendors, cosmetics and Codex pages.', source: SOURCES.steamVersionOneNews },
   { label: 'Developer / publisher', value: 'Digital Sun / 11 bit studios.', source: SOURCES.steam },
   { label: 'Core loop', value: 'Explore dungeons, gather relics, sell them in your shop, and reinvest in the village.', source: SOURCES.steam },
@@ -166,7 +167,7 @@ const LEGACY_REQUIRED_GUIDES = [
   { href: '/version-1-0-update/', title: 'Version 1.0 Guide and Physical Editions', description: 'The Infinite Endless Vault reset rule, 1.0 changes and current boxed edition dates by platform and region.', priority: 'New', image: 'shot4' },
   { href: '/bosses/', title: 'Moonlighter 2 Bosses', description: 'Every boss Steam names, ordered by how many owners have actually beaten them, plus the Ultimate Challenge and Endless Vault completion rates.', priority: 'New', image: 'hero' },
   { href: '/save-transfer-progress-guide/', title: 'Moonlighter 2: The Endless Vault Save Transfer and Progress Guide', description: 'What happened at the 1.0 transition, what Steam Cloud actually covers, and why no official wipe or migration rule was ever published.', priority: 'New', image: 'shot5' },
-  { href: '/moonlighter-2-switch-2/', title: 'Moonlighter 2 Switch 2: Is It Coming to Nintendo Switch 2?', description: 'Current official platform evidence, the Switch 2 answer, and what to watch for in a first-party announcement.', priority: 'New', image: 'header' },
+  { href: '/release-date/', title: 'Moonlighter 2 Release, Platforms and Edition Checklist', description: 'The confirmed PC, PS5, Xbox Series X|S and Switch 2 platforms, boxed edition dates, and the ordered build checks.', priority: 'New', image: 'header' },
   { href: '/gameplay-preview/', title: 'Moonlighter 2: The Endless Vault Gameplay Preview', description: 'The official dungeon-to-shop gameplay loop, what version 1.0 added at both ends of it, and where the evidence stops.', priority: 'New', image: 'hero' },
   { href: '/release-date/', title: 'Release Date', description: 'The Early Access date, the September 2, 2026 version 1.0 date, and what the Steam listing shows now.', priority: 'P2', image: 'header' },
   { href: '/steam-features-guide/', title: 'Steam Features Guide', description: 'Controller support, Steam Cloud, single-player status, and what the current store listing actually confirms.', priority: 'New', image: 'shot4' },
@@ -196,11 +197,11 @@ export const FAQS = [
   },
   {
     question: 'Is Moonlighter 2 coming to Nintendo Switch 2?',
-    answer: 'No Nintendo Switch 2 version has been officially confirmed in the sources tracked here. The version 1.0 launch announcement says console versions are available without naming a single console, and the Steam listing shows Windows as the only platform.',
+    answer: 'Yes. Nintendo Switch 2 is one of the confirmed version 1.0 platforms alongside PC, PS5 and Xbox Series X|S. Silver Lining Direct lists a Switch 2 boxed Standard and Collector’s Edition for November 27, 2026, and SEGA lists a December 10, 2026 Japanese physical release for PS5 and Switch 2. The Steam store page still shows Windows because that field describes the Steam listing only, not the full platform list.',
   },
   {
     question: 'Is Moonlighter 2 on Nintendo Switch?',
-    answer: 'The official sources tracked here do not name a Nintendo Switch or Nintendo Switch 2 version. Steam lists Windows as the platform. The launch announcement asserts that console versions exist but does not identify them, so this should be rechecked whenever Digital Sun or 11 bit studios publishes a platform list.',
+    answer: 'No original Nintendo Switch version is named in the sources tracked here; the confirmed Nintendo hardware is Switch 2. Check the exact hardware and region on a boxed listing before buying, since a Switch 2 edition is not an original Switch product.',
   },
   {
     question: 'When did Moonlighter 2: The Endless Vault enter Early Access?',

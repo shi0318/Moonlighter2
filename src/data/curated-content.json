@@ -1555,10 +1555,10 @@
   "release-date": {
     "slug": "release-date",
     "title": "Moonlighter 2 Release, Platforms and Edition Checklist",
-    "description": "The Moonlighter 2 release date: version 1.0 arrived September 2, 2026, after an Early Access run that started November 19, 2025.",
-    "kicker": "Release tracking",
-    "status": "Launch-day update",
-    "intro": "Moonlighter 2: The Endless Vault has two dates worth knowing. It entered Early Access on November 19, 2025, and version 1.0 released on September 2, 2026. The Steam listing now shows the second one.",
+    "description": "Moonlighter 2 version 1.0 launched September 2, 2026 on PC, PS5, Xbox Series X|S and Nintendo Switch 2. Check the November 27 and December 10 boxed editions, who publishes each version, and how to verify your installed build.",
+    "kicker": "Release and platform tracking | checked December 13, 2026",
+    "status": "Verified",
+    "intro": "Moonlighter 2: The Endless Vault left Early Access as version 1.0 on September 2, 2026, and the confirmed platforms are PC (Windows/Steam), PlayStation 5, Xbox Series X|S and Nintendo Switch 2. Boxed Standard and Collector's Editions followed on November 27, 2026 through Silver Lining Direct, with a December 10, 2026 Japanese physical release from SEGA for PS5 and Switch 2. This page previously answered the Switch 2 question as \"not officially confirmed\" from the September 3, 2026 Steam-listing view; that answer is now out of date. The Steam store page still shows Windows because it describes the Steam SKU, not the full platform list. Use the platform and edition table below, then the ordered checks, to work out which version you have and what to verify before buying or updating.",
     "sections": [
       {
         "heading": "Current Steam listing",
@@ -1589,7 +1589,7 @@
       {
         "heading": "Console versions",
         "paragraphs": [
-          "The launch-day announcement says console versions are available now, in the same sentence that confirms the PC version left Early Access. It does not name a single console, and the Steam listing still shows Windows only. So consoles are officially claimed to exist without an official platform list attached."
+          "The September 2, 2026 launch post said console versions were available without naming them, which is why an earlier version of this page stopped there. Later first-party and publisher listings name the platforms: PC (Windows/Steam), PlayStation 5, Xbox Series X|S and Nintendo Switch 2 are all part of the version 1.0 launch. The Steam store page continues to show Windows as its platform field because that field describes the Steam listing only; it is not a statement that the other SKUs do not exist. Treat the Steam platform field and the full console list as two different facts and check both."
         ]
       },
       {
@@ -1723,78 +1723,232 @@
         }
       },
       {
+        "heading": "Confirmed platforms, versions and dates for December 2026",
+        "paragraphs": [
+          "Four platform facts now have named sources behind them. Version 1.0 released September 2, 2026 on PC, PS5, Xbox Series X|S and Nintendo Switch 2. The September launch post originally scheduled physical editions for November 13, 2026; Silver Lining Direct's six boxed listings checked on November 24 give November 27, 2026 for PC, PS5 and Switch 2 Standard and Collector's Editions. SEGA gives December 10, 2026 for the Japanese PS5 and Switch 2 physical release, and Xbox Series X|S is part of the digital launch rather than the boxed collection. A dated announcement, a store date and a shipped build are three different things: keep them separate when you decide what to buy.",
+          "The table below compares only what is confirmed. It does not claim that every platform runs the same build, that a physical copy installs a different game, or that a save transfers between SKUs, because none of the tracked sources publish those rules."
+        ]
+      },
+      {
+        "heading": "Physical editions by platform and region",
+        "paragraphs": [
+          "Silver Lining Direct lists Standard and Collector's Editions for PC, PlayStation 5 and Nintendo Switch 2, all dated November 27, 2026 in the listings checked on November 24. <a href=\"https://direct.silverliningint.com/collections/moonlighter-2-the-endless-vault-physical-editions-collectors-complete\">Silver Lining's edition collection</a> is the listing to recheck for format and stock. In Japan, <a href=\"https://sega.co.jp/release/260902_1.html\">SEGA's announcement</a> dates the PS5 and Switch 2 boxed releases to December 10, 2026; a <a href=\"https://esportstw.com/2026/09/714357\">report of that SEGA announcement</a> gives 5,400 JPY pre-tax and 5,940 JPY including tax for those Japanese editions. That price applies to the Japanese boxed release described by SEGA, not to every region or to the digital SKUs. Check the exact product listing for format, region and shipping before counting on a delivery date.",
+          "The original November 13 date in the September launch post is historical. If you see it on an older summary, it has been superseded by the November 27 Silver Lining listings and the December 10 Japanese date; do not present it as the current on-sale date."
+        ]
+      },
+      {
+        "heading": "Who publishes each version",
+        "paragraphs": [
+          "Digital Sun is the developer and 11 bit studios the publisher named on the Steam listing. A <a href=\"https://esportstw.com/2026/09/714357\">report of SEGA's September announcement</a> describes the split for the Japanese market: 11 bit studios publishes the PC (Steam) and Xbox Series X|S versions as well as the digital PS5 and Switch 2 versions, while SEGA co-publishes the Japanese PS5 and Switch 2 physical editions with Silver Lining Interactive. This matters when you look for support, patch notes or regional pricing, because the storefront you bought from determines which publisher's notice applies. It does not change the in-game systems: the <a href=\"/weapons/\">weapons guide</a> and the <a href=\"/version-1-0-update/\">version 1.0 breakdown</a> describe the content, not the publishing arrangement."
+        ]
+      },
+      {
+        "heading": "December 1 SEGA combat and dungeon information",
+        "paragraphs": [
+          "On December 1, 2026 SEGA published <a href=\"https://quest-board.jp/zh-hant/quests/official-sega-moonlighter-2-the-endless-vault\">official combat and dungeon information</a> for the Japanese market: three weapon types, relic placement affecting profit, and deeper runs carrying more risk. This is a description of the core shop-and-dungeon loop, not a December patch, a new platform or an edition change. It is consistent with the shop, relic and dungeon mechanics already documented on this site, so it does not invalidate existing guides; it is a first-party restatement of what the loop is. Do not read it as a change to weapon damage values, drop rates or shop prices, none of which that material publishes."
+        ]
+      },
+      {
+        "heading": "December 10 Steam build and version checks",
+        "paragraphs": [
+          "A <a href=\"https://steampeaks.com/app/2350790/moonlighter-2-the-endless-vault/patches\">third-party Steam build record</a> shows a public Windows build on December 10, 2026 (12:05 UTC) and two builds within 30 days, one with patch notes and one unannounced. That is a platform observation, not an official patch note: it does not say what changed, and it does not apply to the console SKUs. Before following any guide that assumes a specific fix, open the update history or properties for your installed build and compare it with the guide's version boundary. The November 27, 2026 \"Save & Go\" rollout and the Steam Deck Verified status are earlier version boundaries covered by the <a href=\"/moonlighter-2-save-and-go-patch-guide/\">Save & Go patch guide</a> and the <a href=\"/save-transfer-progress-guide/\">save transfer guide</a>; a new public build does not by itself reset a save or restore an old one."
+        ]
+      },
+      {
+        "heading": "Ordered checks before you buy or update",
+        "paragraphs": [
+          "Use this order so that a wrong assumption is caught before it costs a purchase or a long run:"
+        ],
+        "bullets": [
+          "1. Name the platform and SKU you are on (Steam/Windows, PS5, Xbox Series X|S or Switch 2) and whether it is digital or boxed. A Steam \"Windows\" field is a storefront fact, not the full platform list.",
+          "2. Match the exact product listing, region and edition to its date: November 27, 2026 for the Silver Lining boxed listings, December 10, 2026 for SEGA's Japanese PS5/Switch 2 release.",
+          "3. Read the installed build in your client's update history or properties. Do not substitute a third-party build date for your own version.",
+          "4. Check the save and cloud boundary on the <a href=\"/save-transfer-progress-guide/\">save transfer guide</a> before a major update; the Steam Cloud category does not publish a conflict-resolution rule or a cross-platform save promise.",
+          "5. For in-game systems, use the <a href=\"/version-1-0-update/\">version 1.0 breakdown</a>, the <a href=\"/weapons/\">weapons reference</a> and the <a href=\"/beginner-guide/\">beginner guide</a>, which are versioned independently of the boxed-edition dates."
+        ]
+      },
+      {
+        "heading": "Common version and buying mistakes, and the recovery order",
+        "paragraphs": [
+          "Most confusion here comes from mixing a storefront field, a boxed date and a build number. The recovery order below starts from the cheapest check:"
+        ],
+        "bullets": [
+          "\"Steam says Windows only\" — recheck the platform list on this page; the Steam field describes the Steam SKU. No purchase or reinstall is needed.",
+          "\"My boxed copy did not arrive on November 13\" — that date was superseded. Recheck the November 27 Silver Lining listing or the December 10 Japanese date for your region, then contact the retailer with the exact listing.",
+          "\"A December build broke my save\" — confirm the installed build first, then consult the <a href=\"/save-transfer-progress-guide/\">save transfer guide</a> and keep an offline backup. A public build record is not evidence that all old saves were affected or restored.",
+          "\"SEGA's combat info changed the weapons\" — it describes three weapon types and relic placement in the existing loop. Compare with the <a href=\"/weapons/\">weapons guide</a> and test in-game rather than changing a build from a marketing description.",
+          "\"Switch 2 box works on my original Switch\" — no original Switch version is named. Verify the exact hardware on the product listing before buying."
+        ]
+      },
+      {
+        "heading": "What changed from the September 3 answer",
+        "paragraphs": [
+          "The September 3, 2026 version of this page was careful about the evidence it had then: the Steam listing showed Windows, and the launch post said console versions existed without naming them. The dates, the Early Access to 1.0 transition, the Steam store categories and the single-player answer are still valid. What changed is the platform answer: publisher and platform listings published between September and December name PS5, Xbox Series X|S and Switch 2, give boxed-edition dates, and split publishing between 11 bit studios and SEGA/Silver Lining. So the \"Switch 2 not confirmed\" wording has been retired in favour of a confirmed-platform answer, and the Steam \"Windows\" field is now labelled as a SKU-level fact rather than a platform limit. No new URL was created for this; the older platform and co-op questions continue to be answered on this page and through their existing redirects."
+        ]
+      },
+      {
         "heading": "Switch 2: Is It Coming to Nintendo Switch 2?",
         "paragraphs": [
-          "The short answer is that Moonlighter 2: The Endless Vault is not officially confirmed for Nintendo Switch 2. Steam lists Windows as the only platform. The version 1.0 launch announcement does say console versions are available — but it does not name a single console, which is not the same as confirming a Nintendo release."
+          "Yes. Nintendo Switch 2 is one of the confirmed version 1.0 platforms, alongside PC, PlayStation 5 and Xbox Series X|S. Silver Lining Direct lists a Switch 2 boxed Standard and Collector's Edition for November 27, 2026, and SEGA lists a December 10, 2026 Japanese physical release for PS5 and Switch 2. This page's earlier \"not officially confirmed\" answer was a status answer from September 3, 2026 based on the Steam listing alone; it is kept here as dated history so that old bookmarks and the <a href=\"/release-date/#switch-2-is-it-coming-to-nintendo-switch-2\">Switch 2 section</a> land on the current answer instead of an outdated one."
         ]
       },
       {
         "heading": "Is Moonlighter 2 coming to Switch 2?",
         "paragraphs": [
-          "No Nintendo Switch 2 version has been named in the official sources tracked for this guide as of September 3, 2026. That is a status answer, not a claim that a Nintendo version can never happen. If Digital Sun or 11 bit studios names one, this page should be updated with the original announcement and the supported platform details."
+          "It is confirmed. The digital version 1.0 release includes Nintendo Switch 2 on September 2, 2026, and there are boxed Switch 2 editions dated November 27, 2026 (Silver Lining Direct) and December 10, 2026 in Japan (SEGA). What is still not named is a version for the original Nintendo Switch: the confirmed hardware is Switch 2. If you are buying a physical copy, match the exact region and platform on the listing rather than assuming every Switch 2 box ships on the same date."
         ]
       },
       {
         "heading": "What the official Steam page confirms",
         "paragraphs": [
-          "The live Moonlighter 2 Steam listing identifies the product as a released Windows game. It lists Single-player, Full controller support, Gamepad recommended, Steam Achievements, Steam Cloud, and Family Sharing. It does not list Nintendo Switch, Nintendo Switch 2, console availability, cross-platform saves, or a Nintendo eShop link."
-        ],
-        "bullets": [
-          "Platform shown: Windows PC.",
-          "Store state: released, out of Early Access.",
-          "Original Early Access release: November 19, 2025.",
-          "Version 1.0 release: September 2, 2026.",
-          "The listing does not show a Switch or Switch 2 platform."
+          "The live Steam listing identifies the product as a released Windows game and lists Single-player, Full controller support, Gamepad recommended, Steam Achievements, Steam Cloud, and Family Sharing. Those are facts about the Steam SKU. The Steam page does not list the console storefronts, the boxed editions, or cross-platform save behaviour, so it cannot be used to deny a PS5, Xbox or Switch 2 release or to promise that a save carries between platforms. For save and update boundaries use the <a href=\"/save-transfer-progress-guide/\">save transfer and progress guide</a>; for what shipped in 1.0 use the <a href=\"/version-1-0-update/\">version 1.0 guide</a>."
         ]
       },
       {
         "heading": "What the launch announcement says about consoles",
         "paragraphs": [
-          "The September 2, 2026 launch post states that Moonlighter 2: The Endless Vault is “officially out of Early Access on PC, and console versions are available now”. That is the single strongest console claim in any first-party source tracked here, and it still names no platform, no storefront, no edition and no release note.",
-          "So the honest reading is narrow: the developer says console versions exist, and no official source tracked here identifies which consoles. A Switch 2 release is neither confirmed nor excluded by that sentence, and this page will not turn an unnamed console into a named one."
+          "The September 2, 2026 launch post states that Moonlighter 2 is \"officially out of Early Access on PC, and console versions are available now\". At the time that sentence was the strongest console claim available and it named no platform. Publisher listings published later supply the names: Silver Lining Direct's boxed collection covers PC, PS5 and Switch 2, SEGA's Japanese announcement names PS5 and Switch 2 for December 10, and Xbox Series X|S is part of the digital launch. The launch post also gave November 13, 2026 as the original physical-edition date; Silver Lining's checked listings now give November 27, so use the date on the exact product listing.",
+          "A release announcement is not a patch note. It does not publish a version string, a build size, or a per-platform build number, so it cannot tell you which build a console copy is running. Verify the installed build in your own client before applying any guide that depends on a specific patch."
         ]
       },
       {
         "heading": "Why people are searching for Moonlighter 2 Switch 2",
         "paragraphs": [
-          "The query reflects a platform question from players who prefer Nintendo hardware, and the original Moonlighter shipped on Switch, which makes the expectation reasonable. The search interest itself is not proof of a port. Until an official source names Switch 2, the safe answer is “not confirmed,” and the page should not imply that a Nintendo release date exists."
+          "The query reflects a real platform question, and the original Moonlighter shipped on Switch, so the expectation was reasonable. It now has a documented answer: Switch 2 is a confirmed version 1.0 platform with named boxed editions. The useful follow-up questions are which edition and region you are buying, whether your copy is digital or physical, and which build is installed. A search suggestion, a retailer thumbnail or a forum post is not evidence for any of those; use the official or publisher listings linked in the sources panel and the checks below."
         ]
       },
       {
         "heading": "Moonlighter 2 Switch versus Switch 2",
         "paragraphs": [
-          "The current evidence does not name either a Nintendo Switch version or a Nintendo Switch 2 version. These are separate platform questions, so a future announcement should state the exact hardware, release timing, edition, performance details, and whether saves or purchases carry across platforms."
+          "These are separate hardware questions. Nintendo Switch 2 is named in the version 1.0 platform list and in the boxed-edition listings; no original Nintendo Switch version is named in the sources tracked here. A Switch 2 boxed edition is not an original Switch product, and the two should not be swapped when checking compatibility, region or a delivery date. If you own only the original Switch, do not treat a Switch 2 listing as proof of a version for your hardware."
         ]
       },
       {
         "heading": "How to verify a future Switch 2 announcement",
         "paragraphs": [
-          "A reliable update should come from Digital Sun, 11 bit studios, an official Nintendo product page, an official Nintendo eShop listing, or an updated official store listing that names the platform. A retailer listing, forum post, search suggestion, or an image without a first-party source is not enough to change the answer on this page."
-        ],
-        "note": {
-          "label": "Current answer",
-          "text": "Moonlighter 2 is not officially confirmed for Nintendo Switch 2 as of September 3, 2026. Unnamed console versions are claimed by the developer as of the September 2, 2026 launch; Windows is the only platform the Steam listing shows."
-        }
+          "For platform and edition claims, a reliable update comes from Digital Sun, 11 bit studios, SEGA, an official Nintendo or console product page, an official store listing, or a publisher's dated boxed-edition collection. For build claims, check the update history in your own client first: a third-party build tracker can show that a public Steam build changed, but it is not a first-party patch note. Note the platform, region, edition, the date you checked and the source before changing how you play or what you buy."
+        ]
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "Moonlighter 2 Steam store page",
+        "url": "https://store.steampowered.com/app/2350790/Moonlighter_2_The_Endless_Vault/",
+        "publisher": "Valve / Steam",
+        "status": "platform",
+        "lastChecked": "2026-12-13",
+        "note": "Windows SKU: release field Sep 2, 2026, no Early Access tag, Single-player, full controller support, Steam Cloud, Family Sharing. The platform field describes this listing only."
+      },
+      {
+        "label": "Official version 1.0 launch announcement (September 2, 2026)",
+        "url": "https://store.steampowered.com/news/app/2350790/view/1842846814440235",
+        "publisher": "Digital Sun / 11 bit studios",
+        "status": "official",
+        "lastChecked": "2026-12-13",
+        "note": "Out of Early Access on PC with console versions available; new systems in 1.0; the original November 13, 2026 physical-edition date that later listings moved."
+      },
+      {
+        "label": "Silver Lining Direct boxed editions",
+        "url": "https://direct.silverliningint.com/collections/moonlighter-2-the-endless-vault-physical-editions-collectors-complete",
+        "publisher": "Silver Lining Interactive",
+        "status": "official",
+        "lastChecked": "2026-12-13",
+        "note": "Six boxed listings checked November 24, 2026: Standard and Collector's Editions for PC, PS5 and Switch 2 dated November 27, 2026."
+      },
+      {
+        "label": "SEGA Japanese boxed edition announcement",
+        "url": "https://sega.co.jp/release/260902_1.html",
+        "publisher": "SEGA",
+        "status": "official",
+        "lastChecked": "2026-12-13",
+        "note": "December 10, 2026 for the Japanese PS5 and Nintendo Switch 2 physical releases."
+      },
+      {
+        "label": "SEGA official combat and dungeon information (December 1, 2026)",
+        "url": "https://quest-board.jp/zh-hant/quests/official-sega-moonlighter-2-the-endless-vault",
+        "publisher": "SEGA",
+        "status": "official",
+        "lastChecked": "2026-12-13",
+        "note": "Three weapon types, relic placement affecting profit, and deeper runs carrying more risk. Core-loop description, not a patch or platform change."
+      },
+      {
+        "label": "Steam public build record",
+        "url": "https://steampeaks.com/app/2350790/moonlighter-2-the-endless-vault/patches",
+        "publisher": "SteamPeaks (third-party build tracker)",
+        "status": "platform",
+        "lastChecked": "2026-12-13",
+        "note": "Public Windows build December 10, 2026 12:05 UTC; two builds in 30 days, one with patch notes, one unannounced. A platform observation, not an official patch note."
+      }
+    ],
     "relatedPages": [
       {
+        "href": "/version-1-0-update/",
+        "title": "Moonlighter 2 Version 1.0 Guide and Physical Editions",
+        "description": "What September 2 shipped, the postgame rule, and the boxed edition dates by platform and region."
+      },
+      {
+        "href": "/save-transfer-progress-guide/",
+        "title": "Moonlighter 2 Save Transfer and Progress Guide",
+        "description": "The 1.0 transition, what Steam Cloud covers, and the version boundary before a major update."
+      },
+      {
+        "href": "/weapons/",
+        "title": "Moonlighter 2 Weapons: Classes, Crafting and Equipment",
+        "description": "The weapon classes and equipment reference, kept separate from edition and platform dates."
+      },
+      {
         "href": "/beginner-guide/",
-        "title": "Moonlighter 2 Beginner Guide: First Runs, Sales and Upgrades",
-        "description": "A fact-first Moonlighter 2 beginner guide covering dungeon runs, relics, shop prices, and village reinvestment."
-      },
-      {
-        "href": "/dungeon-guide/",
-        "title": "Moonlighter 2 Dungeon Guide: Routes, Combat and Run Decisions",
-        "description": "A Moonlighter 2 dungeon guide grounded in the Steam description: route planning, relic collection, backpack space, and escalating rewards."
-      },
-      {
-        "href": "/shop-guide/",
-        "title": "Moonlighter 2 Shop Guide: Stock, Selling and Reinvestment",
-        "description": "A source-tracked Moonlighter 2 shop guide covering player-set prices, customers, decorations, perks, and village investment."
+        "title": "Moonlighter 2 Beginner Guide",
+        "description": "A fact-first first-session route through dungeon runs, relics, selling and village reinvestment."
       }
-    ]
+    ],
+    "table": {
+      "heading": "Platform, edition and version checks at a glance",
+      "headers": [
+        "Platform / SKU",
+        "Version 1.0",
+        "Boxed edition and date",
+        "Publisher / distributor",
+        "Verify before buying"
+      ],
+      "rows": [
+        [
+          "PC (Windows / Steam)",
+          "September 2, 2026",
+          "Standard and Collector's Edition, Silver Lining Direct, November 27, 2026",
+          "11 bit studios (digital)",
+          "Installed Steam build number and the exact boxed listing"
+        ],
+        [
+          "PlayStation 5",
+          "September 2, 2026",
+          "Silver Lining Direct November 27; SEGA Japanese edition December 10, 2026",
+          "11 bit studios (digital); SEGA with Silver Lining Interactive (Japanese boxed)",
+          "Region of the listing and its dated announcement"
+        ],
+        [
+          "Xbox Series X|S",
+          "September 2, 2026 (digital)",
+          "No boxed edition in the tracked listings; digital launch",
+          "11 bit studios",
+          "That you are buying a digital SKU, not a physical one"
+        ],
+        [
+          "Nintendo Switch 2",
+          "September 2, 2026",
+          "Silver Lining Direct November 27; SEGA Japanese edition December 10, 2026",
+          "11 bit studios (digital); SEGA with Silver Lining Interactive (Japanese boxed)",
+          "Exact hardware (Switch 2) and region on the listing"
+        ],
+        [
+          "Nintendo Switch (original)",
+          "No version named in tracked sources",
+          "No boxed edition named",
+          "Not applicable",
+          "Do not treat a Switch 2 listing as an original Switch version"
+        ]
+      ]
+    }
   },
   "version-1-0-update": {
     "slug": "version-1-0-update",

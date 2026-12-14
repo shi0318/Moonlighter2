@@ -50,6 +50,38 @@ export const SOURCES = {
     lastChecked: '2026-09-16',
     note: 'The first post-1.0 hotfix, read September 16, 2026. It adds a DirectX 11 / DirectX 12 selection option and names specific content in its fixes: the Weapon Mastery quest, Hazy Jane, Babyl, Spark, Tresna, the dungeons Kalina and the Gallery area, the enemies Senda, Sergeant Roberto, the CH4 Turret and Electric Slimes, the weapons The Vow and the second greatsword, the Scarabastion armor, Barrier Blessing, legendary chests, the Bloblet room, and the Shared Secret relic.',
   },
+  silverLiningEditions: {
+    label: 'Silver Lining Direct boxed editions',
+    url: 'https://direct.silverliningint.com/collections/moonlighter-2-the-endless-vault-physical-editions-collectors-complete',
+    publisher: 'Silver Lining Interactive',
+    status: 'official',
+    lastChecked: '2026-12-13',
+    note: 'Six boxed listings checked November 24, 2026: Standard and Collector’s Editions for PC, PS5 and Nintendo Switch 2, dated November 27, 2026. Supersedes the November 13 date in the September launch post.',
+  },
+  segaJapanBoxed: {
+    label: 'SEGA Japanese boxed edition announcement',
+    url: 'https://sega.co.jp/release/260902_1.html',
+    publisher: 'SEGA',
+    status: 'official',
+    lastChecked: '2026-12-13',
+    note: 'December 10, 2026 for the Japanese PlayStation 5 and Nintendo Switch 2 physical releases; Xbox Series X|S is part of the digital launch.',
+  },
+  segaCombatInfo: {
+    label: 'SEGA official combat and dungeon information (December 1, 2026)',
+    url: 'https://quest-board.jp/zh-hant/quests/official-sega-moonlighter-2-the-endless-vault',
+    publisher: 'SEGA',
+    status: 'official',
+    lastChecked: '2026-12-13',
+    note: 'Describes three weapon types, relic placement affecting profit, and deeper runs carrying more risk. A core-loop description for the Japanese market, not a patch, platform or edition change.',
+  },
+  steamBuildRecord: {
+    label: 'Steam public build record',
+    url: 'https://steampeaks.com/app/2350790/moonlighter-2-the-endless-vault/patches',
+    publisher: 'SteamPeaks (third-party build tracker)',
+    status: 'platform',
+    lastChecked: '2026-12-13',
+    note: 'Public Windows build on December 10, 2026 12:05 UTC; two builds in 30 days, one with patch notes and one unannounced. A platform observation, not an official patch note.',
+  },
 } satisfies Record<string, SourceRef>;
 
 export const CORE_SOURCES = [SOURCES.steam, SOURCES.steamNews] as const;
