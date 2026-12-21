@@ -1,4 +1,147 @@
 {
+  "moonlighter-2-achievement-100-percent-route": {
+    "slug": "moonlighter-2-achievement-100-percent-route",
+    "title": "Moonlighter 2 Achievement Planning: Which Rare Unlocks Need an Early Route",
+    "description": "Plan a Moonlighter 2 100% run around the rare Steam achievements: Sold Out, Bloblet Rescue Center, Endless Ends With You and Endless Backpack, with dated unlock rates.",
+    "kicker": "Achievement route · checked December 20, 2026",
+    "status": "Released",
+    "intro": "A 56-achievement list is easy to read as a checklist and hard to finish without planning. The December 16, 2026 Steam achievement snapshot records global unlock rates for Moonlighter 2: some are common, and a small group sits in the low single digits. This page owns the 100% meta-question — which rare achievements need an early decision, and which existing guide answers each one. It is not a dungeon walkthrough or a shop guide; it links to those pages instead of copying them. Unlock rates are observations from an aggregate site, not developer-published requirements, and they change as more players finish the game.",
+    "sections": [
+      {
+        "heading": "The rare group, with the check date",
+        "paragraphs": [
+          "The aggregate list checked December 16, 2026 records 56 Steam achievements. The rarest named entries are Sold Out! (all achievements, 2.4%), Bloblet Rescue Center (adopt all Bloblets, 3.8%), Endless Ends With You (4.1%), Endless Backpack (increase backpack capacity to max, 4.4%), Rooting for You (5.5%), Full-Patch Fighter (all Le Patchelier's patches, 6.2%) and The Moonlighter (upgrade the Moonlighter to max level, 6.3%).",
+          "Read those numbers as a snapshot, not as a difficulty rating. They tell you what proportion of tracked Steam players had unlocked each achievement on that date. They do not publish a requirement, a time investment or a guarantee that the same order works for every save."
+        ],
+        "table": {
+          "heading": "Low-unlock achievements and the guide that owns the mechanic",
+          "headers": [
+            "Achievement",
+            "Unlock rate (Dec 16, 2026)",
+            "What it points to"
+          ],
+          "rows": [
+            [
+              "Sold Out!",
+              "2.4%",
+              "The final completion achievement; plan it last, not first"
+            ],
+            [
+              "Bloblet Rescue Center",
+              "3.8%",
+              "Adopt all Bloblets — use the <a href=\"/moonlighter-2-bloblets-guide/\">Bloblets guide</a>"
+            ],
+            [
+              "Endless Ends With You",
+              "4.1%",
+              "Endless Vault progression — use the <a href=\"/moonlighter-2-infinite-endless-vault-guide/\">Endless Vault guide</a>"
+            ],
+            [
+              "Endless Backpack",
+              "4.4%",
+              "Max backpack capacity — use the <a href=\"/moonlighter-2-bag-before-the-door/\">bag and capacity guide</a>"
+            ],
+            [
+              "Rooting for You",
+              "5.5%",
+              "A separate completion branch; record which unlock is missing before grinding"
+            ],
+            [
+              "Full-Patch Fighter",
+              "6.2%",
+              "All Le Patchelier's patches; track them as a set rather than by accident"
+            ],
+            [
+              "The Moonlighter",
+              "6.3%",
+              "Max shop upgrade; the <a href=\"/shop-guide/\">shop guide</a> covers the upgrade loop"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why the rare group needs an early decision",
+        "paragraphs": [
+          "Three of the low-unlock achievements are capacity or collection goals: all Bloblets, max backpack and max Moonlighter level. Those are easier to support from the beginning of a save than to retrofit after spending resources elsewhere. That is an editorial conclusion (E) from the achievement descriptions and the site's existing mechanic guides, not a developer-prescribed route.",
+          "Sold Out! is the all-achievements unlock. It can only be planned last, and its low rate mostly reflects the work in every other row. Treat it as an outcome of the route, not as a separate task."
+        ],
+        "bullets": [
+          "Decide early whether the run is a 100% attempt; a casual first run and a completion run make different upgrade choices.",
+          "Keep a note of which Bloblets and patches are already recorded, so collection goals do not depend on memory.",
+          "Read capacity upgrades as part of a route, not as isolated purchases; the bag and shop guides explain the underlying loops.",
+          "Do not confuse achievement unlock rates with drop rates or with a requirement to replay a dungeon a fixed number of times."
+        ]
+      },
+      {
+        "heading": "An ordered route for a 100% attempt",
+        "paragraphs": [
+          "The order below is guidance built from the site's existing guides and the dated achievement snapshot. It is not a promise of a fastest completion."
+        ],
+        "bullets": [
+          "Start with a save you intend to keep; the <a href=\"/save-transfer-progress-guide/\">save transfer guide</a> explains the build boundary before a major update.",
+          "Set the shop and backpack upgrade decision early using the <a href=\"/shop-guide/\">shop guide</a> and <a href=\"/moonlighter-2-bag-before-the-door/\">bag guide</a>.",
+          "Track Bloblets and Le Patchelier patches as named sets from the first dungeon trips; use the <a href=\"/moonlighter-2-bloblets-guide/\">Bloblets guide</a> for the first set.",
+          "Work Endless Vault progression through the <a href=\"/moonlighter-2-infinite-endless-vault-guide/\">Endless Vault guide</a> rather than treating the arena as an isolated grind.",
+          "Use the <a href=\"/moonlighter-2-dungeon-extraction-guide/\">dungeon extraction guide</a> to keep runs efficient while collecting relics and materials.",
+          "Leave combat-style achievements to the encounters that naturally provide them; the <a href=\"/beginner-guide/\">beginner guide</a> covers the core loop.",
+          "Recheck the achievement list near the end; Sold Out! follows the last other unlock, not a separate action."
+        ]
+      },
+      {
+        "heading": "Boundaries and FAQ",
+        "paragraphs": [
+          "The unlock rates come from a third-party Steam aggregate checked December 16, 2026. They are observations about Steam players, not about console players, and they are not publisher guidance. No drop rate, required run count, exact upgrade cost or hidden achievement trigger is published in the sources used here."
+        ],
+        "bullets": [
+          "Do these percentages tell me how hard an achievement is? No. They show what share of tracked players had unlocked it on one date.",
+          "Are there 56 achievements? The December 16, 2026 aggregate list contains 56 entries; check the live Steam list for the current count.",
+          "Does a low rate mean an achievement is missable? No. It can reflect a late-game unlock, a long set or a simple lack of players attempting it.",
+          "Do console players share these rates? No. The snapshot is Steam global data only.",
+          "Where do I learn the mechanics behind an achievement? Use the linked guide for each mechanic; this page plans the order only."
+        ]
+      }
+    ],
+    "relatedPages": [
+      {
+        "href": "/moonlighter-2-bloblets-guide/",
+        "title": "Bloblets guide",
+        "description": "How the Bloblet rescue collection works and where to start."
+      },
+      {
+        "href": "/moonlighter-2-bag-before-the-door/",
+        "title": "Bag and capacity guide",
+        "description": "Backpack capacity decisions before a dungeon run."
+      },
+      {
+        "href": "/moonlighter-2-infinite-endless-vault-guide/",
+        "title": "Endless Vault guide",
+        "description": "The late-game arena and its progression."
+      },
+      {
+        "href": "/shop-guide/",
+        "title": "Shop guide",
+        "description": "Pricing, expansion and the Moonlighter upgrade loop."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Moonlighter 2 Steam achievements (56 entries with global unlock rates)",
+        "url": "https://thegameextras.com/game/moonlighter-2-the-endless-vault/",
+        "publisher": "TheGameExtras (Steam aggregate)",
+        "status": "third-party",
+        "lastChecked": "2026-12-20",
+        "note": "December 16, 2026 snapshot: 56 achievements and their global unlock percentages. Used as observations, not as publisher requirements."
+      },
+      {
+        "label": "Moonlighter 2 Steam store page",
+        "url": "https://store.steampowered.com/app/2350790/Moonlighter_2_The_Endless_Vault/",
+        "publisher": "Valve / Steam",
+        "status": "platform",
+        "lastChecked": "2026-12-20",
+        "note": "Current achievement list and store features; the live list is the authority for achievement names and counts."
+      }
+    ]
+  },
   "steam-deck-verified-checks": {
     "slug": "steam-deck-verified-checks",
     "title": "Moonlighter 2 Steam Deck Verified Checks: Suspended Runs, Save & Go and the December 10 Build",
@@ -1908,7 +2051,7 @@
       {
         "heading": "December 10 Steam build and version checks",
         "paragraphs": [
-          "A <a href=\"https://steampeaks.com/app/2350790/moonlighter-2-the-endless-vault/patches\">third-party Steam build record</a> shows a public Windows build on December 10, 2026 (12:05 UTC) and two builds within 30 days, one with patch notes and one unannounced. That is a platform observation, not an official patch note: it does not say what changed, and it does not apply to the console SKUs. Before following any guide that assumes a specific fix, open the update history or properties for your installed build and compare it with the guide's version boundary. The November 27, 2026 \"Save & Go\" rollout and the Steam Deck Verified status are earlier version boundaries covered by the <a href=\"/moonlighter-2-save-and-go-patch-guide/\">Save & Go patch guide</a> and the <a href=\"/save-transfer-progress-guide/\">save transfer guide</a>; for what Verified and a suspended handheld session do and do not confirm, see the <a href=\"/steam-deck-verified-checks/\">Steam Deck Verified checks</a>. A new public build does not by itself reset a save or restore an old one."
+          "A <a href=\"https://steampeaks.com/app/2350790/moonlighter-2-the-endless-vault/patches\">third-party Steam build record</a> shows a public Windows build on December 10, 2026 (12:05 UTC) and two builds within 30 days, one with patch notes and one unannounced. That is a platform observation, not an official patch note: it does not say what changed, and it does not apply to the console SKUs. Before following any guide that assumes a specific fix, open the update history or properties for your installed build and compare it with the guide's version boundary. The November 27, 2026 \"Save & Go\" rollout and the Steam Deck Verified status are earlier version boundaries covered by the <a href=\"/moonlighter-2-save-and-go-patch-guide/\">Save & Go patch guide</a> and the <a href=\"/save-transfer-progress-guide/\">save transfer guide</a>; for what Verified and a suspended handheld session do and do not confirm, see the <a href=\"/steam-deck-verified-checks/\">Steam Deck Verified checks</a>. For which rare achievements need an early route on a 100% attempt, see the <a href=\"/moonlighter-2-achievement-100-percent-route/\">achievement planning guide</a>. A new public build does not by itself reset a save or restore an old one."
         ]
       },
       {
