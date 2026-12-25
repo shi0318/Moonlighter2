@@ -288,6 +288,7 @@ export const PAGE_ASSETS: Record<string, AssetKey> = {
   about: 'header',
   contact: 'shot2',
   'privacy-policy': 'header',
+  'winter-sale-deluxe-extras-checks': 'hotShop',
 };
 
 export function getPageAsset(slug: string): SiteAsset {

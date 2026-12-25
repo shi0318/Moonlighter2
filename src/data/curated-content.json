@@ -1,11 +1,187 @@
 {
+  "winter-sale-deluxe-extras-checks": {
+    "slug": "winter-sale-deluxe-extras-checks",
+    "title": "Moonlighter 2 Winter Sale and Deluxe Extras: Base Game, Zen Patio Pack, Artbook and OST",
+    "description": "Compare Moonlighter 2's Winter Sale base-game discount with the Zen Patio Pack, Artbook, OST and Deluxe Edition Bundle.",
+    "kicker": "Purchase decision · checked December 25, 2026",
+    "status": "Released",
+    "intro": "The Steam Winter Sale puts the base game at 35% off while the Deluxe Edition Bundle discounts the extras separately. That raises a specific question for a player who already knows they want Moonlighter 2: are the Zen Patio Pack, Original Artbook and soundtrack worth adding, or is the base game enough? This page owns that product comparison with dated store checks. The <a href=\"/moonlighter-2-achievement-100-percent-route/\">achievement route</a> owns 100% planning, the <a href=\"/steam-deck-verified-checks/\">Steam Deck checks</a> own handheld verification, and the <a href=\"/prices/\">prices page</a> keeps the broader price history. All figures below are store observations from December 23–25, 2026, not permanent prices.",
+    "sections": [
+      {
+        "heading": "The December 2026 store snapshot",
+        "paragraphs": [
+          "The official Steam Deluxe Edition Bundle listing in the Singapore store shows the base game at 35% off (S$30.00 to S$19.50) and the extras at 15% off when bought in the bundle. A separate US store comparison checked December 23, 2026 lists Steam's base game at $19.49, a 90-day low of $9.29 on December 18, 3,761 reviews at 80% positive, and a December 10, 2026 last update. Steam US also lists the base game at $29.99 outside the discount.",
+          "Regional pricing, taxes and bundle math differ. Treat the table as a dated record of what those listings showed, then verify the live store in your own region before paying."
+        ],
+        "table": {
+          "heading": "Products in the December 2026 Steam listings",
+          "headers": [
+            "Product",
+            "What it is",
+            "Dated store observation",
+            "Boundary"
+          ],
+          "rows": [
+            [
+              "Base game",
+              "Moonlighter 2: The Endless Vault",
+              "35% off in the official SG bundle listing; $19.49 US Steam on Dec 23",
+              "Discount ends with the Winter Sale; check regional price"
+            ],
+            [
+              "Zen Patio Pack",
+              "Two cosmetic packs, $4.99 list",
+              "15% off in the Deluxe bundle",
+              "Cosmetic only; requires the base game"
+            ],
+            [
+              "Original Artbook",
+              "Digital artbook, $4.99 list",
+              "15% off in the Deluxe bundle",
+              "Art reference, not gameplay content"
+            ],
+            [
+              "Official Soundtrack",
+              "Music by Christopher Larkin",
+              "Included in the Deluxe Edition Bundle",
+              "No track-level review is published here"
+            ],
+            [
+              "Deluxe Edition Bundle",
+              "Base game + all three extras",
+              "35% off base, 15% off extras in the SG listing",
+              "Verify whether buying the bundle beats your regional bundle price"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What the Zen Patio Pack actually changes",
+        "paragraphs": [
+          "The official Steam description says the Zen Patio Pack contains two cosmetic packs that customise both your shop and the Tresna Entrance, in Andalusian sunlit architecture and Japanese-inspired styling. Each style covers shop elements — cash register, floor, carpet, beds, walls and shelves — and Tresna village elements — beach entrance, portal entrance and carousels.",
+          "That makes the pack a visual choice for players who spend time decorating the shop and walking the village entrance. It adds no dungeon, weapon, backpack slot or achievement; for those decisions see the <a href=\"/shop-guide/\">shop guide</a> and the <a href=\"/moonlighter-2-bag-before-the-door/\">bag guide</a>."
+        ],
+        "bullets": [
+          "Two styles: Andalusian and Japanese-inspired.",
+          "Shop elements in each style: cash register, floor, carpet, beds, walls and shelves.",
+          "Tresna Entrance elements in each style: beach entrance, portal entrance and carousels.",
+          "Requires the base game; cosmetic scope only."
+        ]
+      },
+      {
+        "heading": "Which option fits which player",
+        "paragraphs": [
+          "This is editorial guidance (E) based on the documented product contents, not a store rule or a claim that one bundle is universally cheapest."
+        ],
+        "table": {
+          "heading": "Purchase decision table",
+          "headers": [
+            "If you want...",
+            "Reasonable choice",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Only the game at the lowest sale price",
+              "Base game alone",
+              "Compare Steam's live sale price with authorised retailer prices; note the Dec 18 90-day low of $9.29 was a dated observation"
+            ],
+            [
+              "A decorated shop and village entrance",
+              "Base game + Zen Patio Pack, or the Deluxe bundle if the bundle total is lower",
+              "Confirm the two cosmetic styles are shown in your region's listing"
+            ],
+            [
+              "Art and music alongside the game",
+              "Deluxe Edition Bundle",
+              "Compare the bundle's total against buying the Artbook and OST separately"
+            ],
+            [
+              "100% Steam achievements",
+              "Base game first",
+              "Achievements are tied to the base game; the 12/20 achievement route guide owns that plan"
+            ],
+            [
+              "Handheld play",
+              "Base game, then check Deck guidance",
+              "Steam Deck Verified status is documented on the Steam Deck checks page"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Boundaries and FAQ",
+        "paragraphs": [
+          "No figure here is a promise of a future price, a publisher statement of global USD pricing, or a dated end time for every region. The base-game price observations come from store comparisons updated December 23–24, 2026; the Zen Patio Pack and Deluxe bundle details come from Valve's own Steam listings. The 80% positive / 3,761 review count is a third-party snapshot and changes daily."
+        ],
+        "bullets": [
+          "Is the Zen Patio Pack gameplay content? No. It is two cosmetic packs for the shop and the Tresna Entrance.",
+          "Does the base game include the Zen Patio Pack? No. It is a separate $4.99 add-on, discounted in the Deluxe Edition Bundle.",
+          "Who composed the soundtrack? Christopher Larkin, according to the official Steam Deluxe Edition Bundle description.",
+          "Is the Winter Sale discount permanent? No. It is a dated store condition; verify the live price and end date before checkout.",
+          "Do I need the extras for 100% achievements? No. Use the achievement planning guide for the 56-achievement route."
+        ]
+      }
+    ],
+    "relatedPages": [
+      {
+        "href": "/prices/",
+        "title": "Prices",
+        "description": "Broader price history for the base game."
+      },
+      {
+        "href": "/moonlighter-2-achievement-100-percent-route/",
+        "title": "Achievement route",
+        "description": "Which rare achievements need an early plan."
+      },
+      {
+        "href": "/steam-deck-verified-checks/",
+        "title": "Steam Deck checks",
+        "description": "Handheld verification checks."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Moonlighter 2: The Endless Vault Deluxe Edition Bundle",
+        "url": "https://store.steampowered.com/bundle/86052",
+        "publisher": "Valve / Steam",
+        "status": "platform",
+        "lastChecked": "2026-12-25",
+        "note": "Official bundle listing: base game 35% off, Zen Patio Pack and Original Artbook 15% off, Official Soundtrack by Christopher Larkin."
+      },
+      {
+        "label": "Moonlighter 2 - Zen Patio Pack",
+        "url": "https://store.steampowered.com/app/4935250/Moonlighter_2_The_Endless_Vault_Zen_Patio_Pack/",
+        "publisher": "Valve / Steam",
+        "status": "platform",
+        "lastChecked": "2026-12-25",
+        "note": "Two cosmetic packs for the shop and Tresna Entrance; cash register, floor, carpet, beds, walls, shelves; beach entrance, portal entrance, carousels."
+      },
+      {
+        "label": "US store price comparison and Steam charts",
+        "url": "https://www.keyfinder.gg/en/game/moonlighter-2-the-endless-vault/united-states",
+        "publisher": "Keyfinder",
+        "status": "third-party",
+        "lastChecked": "2026-12-23",
+        "note": "Dated Dec 23 snapshot: Steam $19.49, 90-day low $9.29 on Dec 18, Winter Sale live until Jan 4."
+      },
+      {
+        "label": "Moonlighter 2 sales and revenue estimate",
+        "url": "https://markan.games/games/2350790-moonlighter-2-the-endless-vault",
+        "publisher": "Markan",
+        "status": "third-party",
+        "lastChecked": "2026-12-24",
+        "note": "Dec 24 snapshot: 3,761 Steam reviews at 80% positive, $29.99 list price, last update Dec 10, 2026."
+      }
+    ]
+  },
   "moonlighter-2-achievement-100-percent-route": {
     "slug": "moonlighter-2-achievement-100-percent-route",
     "title": "Moonlighter 2 Achievement Planning: Which Rare Unlocks Need an Early Route",
     "description": "Plan a Moonlighter 2 100% run around the rare Steam achievements: Sold Out, Bloblet Rescue Center, Endless Ends With You and Endless Backpack, with dated unlock rates.",
     "kicker": "Achievement route · checked December 20, 2026",
     "status": "Released",
-    "intro": "A 56-achievement list is easy to read as a checklist and hard to finish without planning. The December 16, 2026 Steam achievement snapshot records global unlock rates for Moonlighter 2: some are common, and a small group sits in the low single digits. This page owns the 100% meta-question — which rare achievements need an early decision, and which existing guide answers each one. It is not a dungeon walkthrough or a shop guide; it links to those pages instead of copying them. Unlock rates are observations from an aggregate site, not developer-published requirements, and they change as more players finish the game.",
+    "intro": "A 56-achievement list is easy to read as a checklist and hard to finish without planning. The December 16, 2026 Steam achievement snapshot records global unlock rates for Moonlighter 2: some are common, and a small group sits in the low single digits. This page owns the 100% meta-question — which rare achievements need an early decision, and which existing guide answers each one. It is not a dungeon walkthrough or a shop guide; it links to those pages instead of copying them. Unlock rates are observations from an aggregate site, not developer-published requirements, and they change as more players finish the game. For the December 2026 store decision between the base game, Zen Patio Pack and Deluxe Edition Bundle, see the <a href=\"/winter-sale-deluxe-extras-checks/\">Winter Sale and Deluxe extras guide</a>.",
     "sections": [
       {
         "heading": "The rare group, with the check date",
