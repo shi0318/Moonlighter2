@@ -1,4 +1,127 @@
 {
+  "pc-requirements-and-ssd-checks": {
+    "slug": "pc-requirements-and-ssd-checks",
+    "title": "Moonlighter 2 PC Requirements: Minimum Specs, 6 GB Storage and SSD vs HDD",
+    "description": "Check the official Moonlighter 2 minimum and recommended PC specs, 6 GB storage, SSD vs HDD, DirectX 11 vs 12 and ultrawide support.",
+    "kicker": "PC hardware check · checked December 30, 2026",
+    "status": "Released",
+    "intro": "Moonlighter 2: The Endless Vault is a full 3D action roguelike and shop sim, so the practical pre-purchase question is whether your desktop can run it and whether an SSD is mandatory. The official Steam requirements answer both: 6 GB of available space, an SSD recommended but HDD supported, and a low 12 GB RAM minimum. This page keeps the two official spec tiers and their footnotes in one place; it is not a Steam Deck verification or a DirectX stutter troubleshooting guide.",
+    "sections": [
+      {
+        "heading": "Minimum vs recommended PC requirements",
+        "paragraphs": [
+          "Valve's official Steam listing and Steam Help page publish the following Windows 10 64-bit requirements for Moonlighter 2 (1.0 released September 2, 2026; Early Access began November 19, 2025). Note that both tiers list the same 6 GB storage figure and both recommend an SSD."
+        ]
+      },
+      {
+        "heading": "What the footnotes actually mean",
+        "paragraphs": [
+          "An SSD is recommended rather than required: the store explicitly says HDD is supported at the minimum tier. That is different from a game that hard-requires an SSD for streaming, and it matters if your only free storage is a mechanical drive. Expect loading to be slower on an HDD, but do not treat an SSD as a hidden minimum spec.",
+          "DirectX 11 at minimum and DirectX 12 for the recommended tier means a DX11-capable GPU can meet the official baseline. Ultrawide screens are supported in both tiers. Full controller support, 56 Steam achievements, Steam Cloud, Steam Trading Cards and 10 supported languages with English audio are listed on the same store page."
+        ],
+        "bullets": [
+          "6 GB is the listed available-space requirement; leave extra room for future updates and shader caches.",
+          "The recommended CPU/GPU pairing moves up a generation and raises DirectX from 11 to 12; no frame-rate target is published with either tier.",
+          "Third-party trackers also list 10 languages, English audio, full controller support and 56 achievements; the store listing is the authority for the hardware numbers."
+        ]
+      },
+      {
+        "heading": "How this differs from the Deck and stutter guides",
+        "paragraphs": [
+          "This page is a desktop hardware eligibility check. If you are asking about valve handheld compatibility, read the <a href=\"/steam-deck-verified-checks/\">Steam Deck Verified checks</a> instead. If the game already runs but stutters on a DirectX configuration, use the <a href=\"/moonlighter-2-directx-stutter-test/\">DirectX stutter test</a>. For the December 2026 Winter Sale and Deluxe extras comparison, see the <a href=\"/winter-sale-deluxe-extras-checks/\">Winter Sale and Deluxe extras guide</a>.",
+          "No source used here publishes a measured FPS figure, a specific SSD read-speed threshold, or a minimum requirement for macOS or Linux. Check the live Steam page before buying if your hardware sits close to the minimum."
+        ]
+      }
+    ],
+    "relatedPages": [
+      {
+        "href": "/steam-deck-verified-checks/",
+        "title": "Steam Deck Verified Checks",
+        "description": "Handheld compatibility and settings."
+      },
+      {
+        "href": "/moonlighter-2-directx-stutter-test/",
+        "title": "DirectX Stutter Test",
+        "description": "Troubleshooting stutter on a running PC build."
+      },
+      {
+        "href": "/winter-sale-deluxe-extras-checks/",
+        "title": "Winter Sale and Deluxe Extras",
+        "description": "December 2026 store products and costs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Moonlighter 2: The Endless Vault Steam store page",
+        "url": "https://store.steampowered.com/app/2350790/Moonlighter_2_The_Endless_Vault/",
+        "publisher": "Valve / Steam",
+        "status": "platform",
+        "lastChecked": "2026-12-30",
+        "note": "Official minimum and recommended Windows specifications, 6 GB storage, SSD recommended / HDD supported, DirectX 11 vs 12, ultrawide support."
+      },
+      {
+        "label": "Steam Help: game technical issue requirements",
+        "url": "https://help.steampowered.com/en/wizard/HelpWithGameTechnicalIssue?appid=2350790",
+        "publisher": "Valve / Steam",
+        "status": "platform",
+        "lastChecked": "2026-12-30",
+        "note": "Same official minimum and recommended tables, plus release dates (Early Access Nov 19, 2025; 1.0 Sep 2, 2026)."
+      },
+      {
+        "label": "Moonlighter 2 tracker snapshot",
+        "url": "https://oyundb.net/en/app/2350790",
+        "publisher": "Oyundb",
+        "status": "third-party",
+        "lastChecked": "2026-12-30",
+        "note": "Dec 28, 2026 third-party snapshot: full controller support, 56 achievements, 10 languages, English audio, 6 GB storage."
+      }
+    ],
+    "table": {
+      "heading": "Official Moonlighter 2 PC specifications (checked December 30, 2026)",
+      "headers": [
+        "Component",
+        "Minimum",
+        "Recommended"
+      ],
+      "rows": [
+        [
+          "OS",
+          "Windows 10 64-bit",
+          "Windows 10 64-bit"
+        ],
+        [
+          "Processor",
+          "AMD Ryzen 7 2700 or Intel Core i5-10400F",
+          "AMD Ryzen 5 3600 or Intel Core i5-12500"
+        ],
+        [
+          "Memory",
+          "12 GB RAM",
+          "16 GB RAM"
+        ],
+        [
+          "Graphics",
+          "AMD Radeon RX 5500 XT / GeForce GTX 1650 / Intel Arc A750",
+          "AMD Radeon RX 5700 / GeForce RTX 3060 / Intel Arc A770"
+        ],
+        [
+          "DirectX",
+          "Version 11",
+          "Version 12"
+        ],
+        [
+          "Storage",
+          "6 GB available space",
+          "6 GB available space"
+        ],
+        [
+          "Additional notes",
+          "SSD recommended, HDD supported; ultrawide supported",
+          "SSD recommended; ultrawide supported"
+        ]
+      ]
+    }
+  },
   "winter-sale-deluxe-extras-checks": {
     "slug": "winter-sale-deluxe-extras-checks",
     "title": "Moonlighter 2 Winter Sale and Deluxe Extras: Base Game, Zen Patio Pack, Artbook and OST",
@@ -324,7 +447,7 @@
     "description": "What Steam Deck Verified, Save & Go autosaves and the December 10, 2026 public build do and do not confirm for a Moonlighter 2 handheld session, with ordered pre-session and failure checks.",
     "kicker": "Handheld session checks · December 14, 2026",
     "status": "Verified",
-    "intro": "A Steam Deck Verified label tells you how a game is presented on the Steam store; it does not promise that every suspend, resume or dungeon run survives a handheld session. Moonlighter 2 has two separate things to keep apart: the November 27 Save & Go patch, which added autosaves at key moments inside a dungeon, and a Deck session you interrupt by suspending the system or closing the game. A <a href=\"https://steampeaks.com/app/2350790/moonlighter-2-the-endless-vault/patches\">third-party build record</a> also shows a public Windows build on December 10, 2026, but that record does not publish what changed and does not describe a Deck-specific fix. This page owns the handheld-session question: what to check before a run, how to read a resume, and what Verified does not settle. For desktop DirectX comparisons use the <a href=\"/moonlighter-2-directx-stutter-test/\">stutter test guide</a>; for the patch's dungeon and achievement fixes use the <a href=\"/moonlighter-2-save-and-go-patch-guide/\">Save & Go patch guide</a>.",
+    "intro": "A Steam Deck Verified label tells you how a game is presented on the Steam store; it does not promise that every suspend, resume or dungeon run survives a handheld session. Moonlighter 2 has two separate things to keep apart: the November 27 Save & Go patch, which added autosaves at key moments inside a dungeon, and a Deck session you interrupt by suspending the system or closing the game. A <a href=\"https://steampeaks.com/app/2350790/moonlighter-2-the-endless-vault/patches\">third-party build record</a> also shows a public Windows build on December 10, 2026, but that record does not publish what changed and does not describe a Deck-specific fix. This page owns the handheld-session question: what to check before a run, how to read a resume, and what Verified does not settle. For desktop DirectX comparisons use the <a href=\"/moonlighter-2-directx-stutter-test/\">stutter test guide</a>; for the patch's dungeon and achievement fixes use the <a href=\"/moonlighter-2-save-and-go-patch-guide/\">Save & Go patch guide</a>. For the separate desktop hardware baseline, see the <a href=\"/pc-requirements-and-ssd-checks/\">PC requirements and SSD checks</a>.",
     "sections": [
       {
         "heading": "What Verified answers, and what it does not",

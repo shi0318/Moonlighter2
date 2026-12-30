@@ -1,5 +1,6 @@
 // Add a path only after that page has had a material, verifiable update.
 const PAGE_LASTMOD = {
+  '/pc-requirements-and-ssd-checks/': '2026-12-30',
   '/winter-sale-deluxe-extras-checks/': '2026-12-25',
   '/moonlighter-2-achievement-100-percent-route/': '2026-12-20',
   '/steam-deck-verified-checks/': '2026-12-14',
@@ -12,7 +13,7 @@ const PAGE_LASTMOD = {
 "/moonlighter-2-bloblets-guide/": "2026-11-04",
 "/senda-poison-scarabastion-fair-build/": "2026-11-01",
 "/infinite-vault-threshold-budget-route/": "2026-11-01",
-  '/': '2026-12-25',
+  '/': '2026-12-30',
   '/beginner-guide/': '2026-09-07',
   '/version-1-0-update/': '2026-11-24',
   '/release-date/': '2026-12-14',
